@@ -44,19 +44,43 @@
         }
 
         @media (max-width: 1282px) {
+            .of-love {
+                max-width: calc((315 / 1282) * 100vw);
+            }
+
             img.couple-name {
                 max-width: calc((727 / 1282) * 100vw);
+            }
+
+            hr {
+                max-width: calc((100 / 1282) * 100vw);
+            }
+
+            .text-box {
+                .date {
+                    font-size: calc((27 / 1282) * 100vw);
+                }
             }
         }
 
         @media (max-width: 600px) {
-            aspect-ratio: 600 / 950;
-            background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/hero_bg.png') no-repeat bottom / 180%,
-                url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/base_bg.png') no-repeat center / cover;
+            aspect-ratio: 600 / 900;
+
+            // background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/hero_bg.png') no-repeat bottom / 180%,
+            //     url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/base_bg.png') no-repeat center / cover;
+            .of-love {
+                max-width: calc((215 / 600) * 100vw);
+            }
 
             img.couple-name {
                 max-width: calc((452 / 600) * 100vw);
-                margin-top: 45%;
+                // margin-top: 45%;
+            }
+
+            .text-box {
+                .date {
+                    font-size: calc((20 / 600) * 100vw);
+                }
             }
         }
     }

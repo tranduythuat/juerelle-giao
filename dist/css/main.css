@@ -691,18 +691,31 @@ nav .sidebar a {
   font-family: "NotoSerifKRExtraLight", sans-serif;
 }
 @media (max-width: 1282px) {
+  .hero .content .of-love {
+    max-width: 24.5709828393vw;
+  }
   .hero .content img.couple-name {
     max-width: 56.7082683307vw;
+  }
+  .hero .content hr {
+    max-width: 7.8003120125vw;
+  }
+  .hero .content .text-box .date {
+    font-size: 2.1060842434vw;
   }
 }
 @media (max-width: 600px) {
   .hero .content {
-    aspect-ratio: 600/950;
-    background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/hero_bg.png") no-repeat bottom/180%, url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/base_bg.png") no-repeat center/cover;
+    aspect-ratio: 600/900;
+  }
+  .hero .content .of-love {
+    max-width: 35.8333333333vw;
   }
   .hero .content img.couple-name {
     max-width: 75.3333333333vw;
-    margin-top: 45%;
+  }
+  .hero .content .text-box .date {
+    font-size: 3.3333333333vw;
   }
 }
 
