@@ -862,11 +862,12 @@ nav .sidebar a {
   min-width: 145px;
 }
 .invite .celebration-card {
-  background: #fff9ed;
   border-radius: 28px;
   max-width: 860px;
   padding: 2% 0 1.5%;
   width: 100%;
+  background: url("../../assets/images/flower_01.png") no-repeat left/contain;
+  background-color: #fff9ed;
 }
 .invite .celebration-card h3,
 .invite .celebration-card p {
@@ -1017,7 +1018,9 @@ nav .sidebar a {
   }
   .invite .celebration-card {
     border-radius: 20px;
-    padding: 16px 10px;
+    padding: 16px 20px;
+    background: url("../../assets/images/flower_01.png") no-repeat bottom left/30%;
+    background-color: #fff9ed;
   }
   .invite .celebration-card h3,
   .invite .celebration-card p,
@@ -1073,15 +1076,23 @@ nav .sidebar a {
   color: #fff;
   cursor: pointer;
   font-family: "SVG-gotham-book", sans-serif;
-  padding: 9px 28px;
+  padding: 25% 85%;
 }
 
+@media (max-width: 600px) {
+  .invite-detail-title {
+    font-size: 4vw;
+  }
+  .invite-detail-body {
+    font-size: 3vw;
+  }
+}
 .ourstory {
   color: #324372;
   width: 100%;
 }
 .ourstory .content {
-  background: url("../../assets/images/base_bg.png") repeat center/105%;
+  background: url("../../assets/images/ourstory_bg_bt.png") no-repeat bottom right/contain, url("../../assets/images/base_bg.png") repeat center/105%;
   margin: 0 auto;
   overflow: hidden;
   padding: clamp(44px, 7vw, 90px) 4% 6%;
@@ -1398,6 +1409,408 @@ nav .sidebar a {
   }
   .destination .content .faq-box .faq-container .faq-item .faq-content p {
     font-size: 2.6666666667vw;
+  }
+}
+
+.wedding-day {
+  color: #324372;
+  width: 100%;
+}
+.wedding-day .content {
+  background: url("../../assets/images/flower_02.png") no-repeat top left/25%, url("../../assets/images/base_bg.png") repeat center/cover;
+  margin: 0 auto;
+  padding: 10% 0;
+  width: 100%;
+}
+.wedding-day .wedding-day-header {
+  text-align: center;
+}
+.wedding-day .wedding-day-header h2 {
+  color: #40558c;
+  font-family: "PinyonScript", sans-serif;
+  font-size: 101px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+.wedding-day .wedding-day-header p {
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 28px;
+  margin: 2% 0 2%;
+}
+.wedding-day .wedding-day-rule {
+  background: rgba(168, 135, 90, 0.7);
+  display: block;
+  height: 1px;
+  margin: 0 auto;
+  width: 58px;
+}
+.wedding-day .getting-ready {
+  align-items: center;
+  display: grid;
+  gap: 5%;
+  grid-template-columns: minmax(210px, 0.75fr) minmax(0, 1.25fr);
+  margin: 0 auto;
+  max-width: 1120px;
+  width: 100%;
+  margin-top: 5%;
+}
+.wedding-day .getting-ready-photo {
+  aspect-ratio: 1/1;
+  border-radius: 50% 50% 0 0/42% 42% 0 0;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+.wedding-day .getting-ready-copy {
+  font-family: "MontserratMedium", sans-serif;
+  font-size: 21px;
+  line-height: 1.55;
+}
+.wedding-day .getting-ready-copy h3 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  margin: 0 0 3%;
+}
+.wedding-day .getting-ready-copy p {
+  margin: 0 0 2%;
+}
+.wedding-day .service-list {
+  display: grid;
+  gap: 3px 18px;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  list-style: disc;
+  margin: 0 auto 5%;
+  padding-left: 1.2em;
+  text-align: left;
+}
+.wedding-day .service-list li::marker {
+  color: #40558c;
+}
+.wedding-day .getting-ready-note {
+  color: rgba(50, 67, 114, 0.57);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.55;
+  margin: 3% auto 4%;
+  max-width: 1137px;
+  text-align: center;
+}
+.wedding-day .dresscode-card {
+  align-items: center;
+  background: #fdf7e0;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  display: grid;
+  gap: 2.5%;
+  grid-template-columns: auto 1px minmax(180px, 1fr) auto;
+  margin: 0 auto;
+  max-width: 1170px;
+  min-height: 118px;
+  padding: 2% 4%;
+  width: 100%;
+}
+.wedding-day .dresscode-card h3 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  margin: 0;
+  white-space: nowrap;
+}
+.wedding-day .dresscode-card p {
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 420px;
+  text-align: left;
+}
+.wedding-day .dresscode-divider {
+  background: rgba(182, 79, 52, 0.45);
+  height: 48px;
+  width: 1px;
+}
+.wedding-day .dresscode-palette {
+  align-items: center;
+  display: flex;
+  justify-content: flex-end;
+}
+.wedding-day .palette-color {
+  border: 2px solid #fff9e9;
+  border-radius: 50%;
+  display: block;
+  margin-left: -8px;
+  width: 70px;
+  aspect-ratio: 1;
+}
+.wedding-day .palette-color:first-child {
+  margin-left: 0;
+}
+.wedding-day .palette-blue {
+  background: #99b5d2;
+}
+.wedding-day .palette-green {
+  background: #a8ad72;
+}
+.wedding-day .palette-brown {
+  background: #c3a36d;
+}
+.wedding-day .palette-yellow {
+  background: #f5dd96;
+}
+.wedding-day .palette-white {
+  background: #f4f2ed;
+}
+.wedding-day .timeline {
+  margin: 7% auto 0;
+  max-width: 820px;
+  width: 100%;
+}
+.wedding-day .timeline-content {
+  width: 100%;
+}
+.wedding-day .timeline-title {
+  color: #40558c;
+  font-family: "PinyonScript", sans-serif;
+  font-size: 84px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0 0 5%;
+  text-align: center;
+}
+.wedding-day .timeline-list {
+  position: relative;
+}
+.wedding-day .timeline-list::before {
+  background: repeating-linear-gradient(to bottom, #b28b56 0, #b28b56 3px, transparent 3px, transparent 8px);
+  content: "";
+  left: 34px;
+  position: absolute;
+  top: 35px;
+  bottom: 35px;
+  width: 1px;
+}
+.wedding-day .timeline-item {
+  align-items: center;
+  display: grid;
+  gap: 10%;
+  grid-template-columns: 70px minmax(0, 1fr);
+  min-height: 100px;
+  padding: 8px 0;
+  position: relative;
+}
+.wedding-day .timeline-item:not(:last-child) {
+  margin-bottom: 10%;
+}
+.wedding-day .timeline-icon-wrap {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  width: 70px;
+  aspect-ratio: 1;
+  z-index: 1;
+}
+.wedding-day .timeline-icon-wrap::before {
+  background: rgba(248, 247, 242, 0.94);
+  border: 1px solid rgba(178, 139, 86, 0.45);
+  border-radius: 50%;
+  content: "";
+  position: absolute;
+  width: 110px;
+  aspect-ratio: 1;
+  z-index: -1;
+}
+.wedding-day .timeline-icon-wrap img {
+  height: auto;
+  object-fit: contain;
+}
+.wedding-day .timeline-copy {
+  font-family: "MontserratRegular", sans-serif;
+  text-align: left;
+}
+.wedding-day .timeline-copy .time {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 28px;
+  line-height: 1.4;
+  margin: 0 0 5px;
+}
+.wedding-day .timeline-copy .timeline-description {
+  font-family: "MontserratRegular", sans-serif;
+  color: rgba(50, 67, 114, 0.63);
+  font-size: 21px;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 730px;
+}
+@media (max-width: 1282px) {
+  .wedding-day .wedding-day-header h2 {
+    font-size: 7.8783151326vw;
+  }
+  .wedding-day .wedding-day-header p {
+    font-size: 2.1840873635vw;
+  }
+  .wedding-day .wedding-day-rule {
+    width: 4.5241809672vw;
+  }
+  .wedding-day .getting-ready {
+    max-width: 87.3634945398vw;
+  }
+  .wedding-day .getting-ready-copy {
+    font-size: 1.6380655226vw;
+  }
+  .wedding-day .getting-ready-copy h3 {
+    font-size: 2.496099844vw;
+  }
+  .wedding-day .getting-ready-note {
+    font-size: 1.4040561622vw;
+    max-width: 88.6895475819vw;
+  }
+  .wedding-day .dresscode-card {
+    max-width: 91.263650546vw;
+    min-height: 9.2043681747vw;
+  }
+  .wedding-day .dresscode-card h3 {
+    font-size: 2.496099844vw;
+  }
+  .wedding-day .dresscode-card p {
+    font-size: 1.6380655226vw;
+    max-width: 32.7613104524vw;
+  }
+  .wedding-day .dresscode-divider {
+    height: 3.744149766vw;
+  }
+  .wedding-day .palette-color {
+    margin-left: -0.624024961vw;
+    width: 5.7722308892vw;
+  }
+  .wedding-day .timeline {
+    max-width: 63.9625585023vw;
+  }
+  .wedding-day .timeline-title {
+    font-size: 6.5522620905vw;
+  }
+  .wedding-day .timeline-list::before {
+    left: 34px;
+    top: 35px;
+    bottom: 35px;
+  }
+  .wedding-day .timeline-item {
+    min-height: 7.8003120125vw;
+  }
+  .wedding-day .timeline-icon-wrap {
+    width: 5.4602184087vw;
+  }
+  .wedding-day .timeline-icon-wrap::before {
+    width: 8.5803432137vw;
+  }
+  .wedding-day .timeline-copy .time {
+    font-size: 2.1840873635vw;
+  }
+  .wedding-day .timeline-copy .timeline-description {
+    font-size: 1.6380655226vw;
+    max-width: 56.9422776911vw;
+  }
+}
+@media (max-width: 600px) {
+  .wedding-day .wedding-day-header h2 {
+    font-size: 8.6666666667vw;
+  }
+  .wedding-day .wedding-day-header p {
+    font-size: 3vw;
+  }
+  .wedding-day .wedding-day-rule {
+    width: 9.6666666667vw;
+  }
+  .wedding-day .getting-ready {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    max-width: 83.3333333333vw;
+  }
+  .wedding-day .getting-ready-photo {
+    width: 80%;
+    margin: 0 auto;
+  }
+  .wedding-day .getting-ready-copy {
+    font-size: 3.5vw;
+  }
+  .wedding-day .getting-ready-copy h3 {
+    font-size: 3.6666666667vw;
+  }
+  .wedding-day .getting-ready-copy p {
+    font-size: 2.6666666667vw;
+  }
+  .wedding-day .service-list {
+    font-size: 2.6666666667vw;
+  }
+  .wedding-day .getting-ready-note {
+    font-size: 2.6666666667vw;
+    max-width: 86.6666666667vw;
+  }
+  .wedding-day .dresscode-card {
+    max-width: 86.6666666667vw;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    padding: 5% 0;
+    border-radius: 7.5vw;
+  }
+  .wedding-day .dresscode-card h3 {
+    font-size: 3.6666666667vw;
+  }
+  .wedding-day .dresscode-card p {
+    font-size: 2.6666666667vw;
+    max-width: 70vw;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .wedding-day .dresscode-divider {
+    height: 1px;
+    width: 8vw;
+    margin: 2% auto;
+  }
+  .wedding-day .dresscode-palette {
+    justify-content: center;
+    margin-top: 3%;
+  }
+  .wedding-day .palette-color {
+    margin-left: -1.3333333333vw;
+    width: 9vw;
+  }
+  .wedding-day .timeline {
+    margin-top: 12%;
+    width: 84%;
+  }
+  .wedding-day .timeline-title {
+    font-size: 7.3333333333vw;
+    margin-bottom: 4%;
+  }
+  .wedding-day .timeline-list::before {
+    left: 4.5vw;
+  }
+  .wedding-day .timeline-item {
+    gap: 2vw;
+    grid-template-columns: 9.3333333333vw minmax(0, 1fr);
+    min-height: 14.3333333333vw;
+  }
+  .wedding-day .timeline-icon-wrap {
+    height: 9.3333333333vw;
+    width: 9.3333333333vw;
+  }
+  .wedding-day .timeline-icon-wrap::before {
+    height: 9.6666666667vw;
+    width: 9.6666666667vw;
+  }
+  .wedding-day .timeline-icon-wrap img {
+    max-height: 6.3333333333vw;
+    width: 6.3333333333vw;
+  }
+  .wedding-day .timeline-copy .time {
+    font-size: 3vw;
+  }
+  .wedding-day .timeline-copy .timeline-description {
+    font-size: 2.3333333333vw;
   }
 }
 

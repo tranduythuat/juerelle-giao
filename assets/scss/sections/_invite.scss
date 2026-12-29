@@ -168,11 +168,12 @@
     }
 
     .celebration-card {
-        background: #fff9ed;
         border-radius: 28px;
         max-width: 860px;
         padding: 2% 0 1.5%;
         width: 100%;
+        background: url('../../assets/images/flower_01.png') no-repeat left / contain;
+        background-color: #fff9ed;
 
         h3,
         p {
@@ -367,7 +368,9 @@
 
         .celebration-card {
             border-radius: 20px;
-            padding: 16px 10px;
+            padding: 16px 20px;
+            background: url('../../assets/images/flower_01.png') no-repeat bottom left / 30%;
+            background-color: #fff9ed;
         }
 
         .celebration-card h3,
@@ -430,5 +433,15 @@
     color: #fff;
     cursor: pointer;
     font-family: $font-SVG-gothamBook;
-    padding: 9px 28px;
+    padding: 25% 85%;
+}
+
+@media (max-width: 600px) {
+    .invite-detail-title {
+        font-size: calc((24 / 600) * 100vw);
+    }
+
+    .invite-detail-body {
+        font-size: calc((18 / 600) * 100vw);
+    }
 }

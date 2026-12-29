@@ -5,7 +5,9 @@
     width: 100%;
 
     .content {
-        background: url('../../assets/images/base_bg.png') repeat center / 105%;
+        background:
+            url('../../assets/images/ourstory_bg_bt.png') no-repeat bottom right / contain,
+            url('../../assets/images/base_bg.png') repeat center / 105%;
         margin: 0 auto;
         overflow: hidden;
         padding: clamp(44px, 7vw, 90px) 4% 6%;
