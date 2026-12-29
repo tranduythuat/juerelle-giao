@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Koa & Thy</title>
+  <meta property="og:title" content="Koa and Thy" />
+  <meta property="og:description" content="23.02.2027" />
+  <meta property="og:type" content="website" />
+
+  <meta property="og:image"
+    content="https://i.postimg.cc/Qxn2Mk3X/2a-Obo-Qo-H4DP0Bc-RFrlkrr89i9u-Ujok-CW9d2XOSsi.jpg" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="400" />
+
+  <link rel="stylesheet" href="dist/css/main.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <nav id="navbar">
+      <ul class="sidebar menu-items">
+        <li onclick="hideSidebar()" class="close-icon">
+          <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26">
+              <path
+                d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+            </svg></a>
+        </li>
+        <li><a href="#destination">THE DESTINATION</a></li>
+        <li><a href="#story">THE STORY</a></li>
+        <li><a href="#lookbook">THE LOOKBOOK</a></li>
+        <li><a href="#travel">THE TRAVEL GUIDE</a></li>
+        <li><a href="#before">BEFORE YOU ARRIVE</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+      </ul>
+      <ul class="menu-items">
+        <li class="hideOnMobile"><a href="#destination">THE <br>DESTINATION</a></li>
+        <li class="hideOnMobile"><a href="#story">THE <br> STORY</a></li>
+        <li class="hideOnMobile"><a href="#lookbook">THE <br> LOOKBOOK</a></li>
+        <li class="nav-logo"><a href="#"><img src="assets/images/logo.png" alt="" data-animate="fade-down"></a></li>
+        <li class="hideOnMobile"><a href="#travel">THE <br>TRAVEL GUIDE</a></li>
+        <li class="hideOnMobile"><a href="#before">BEFORE <br>YOU ARRIVE</a></li>
+        <li class="hideOnMobile"><a href="#rsvp">RSVP</a></li>
+        <li class="menu-button" onclick="showSidebar()">
+          <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26">
+              <path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+            </svg></a>
+        </li>
+      </ul>
+    </nav>
+    <script>
+      function showSidebar() {
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'flex'
+      }
+      function hideSidebar() {
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'none'
+      }
+    </script>
+    <!-- HERO / COVER -->
+    <section class="hero">
+      <div class="content">
+        <img src="assets/images/text_img_01.png" class="text-img-01" data-animate="fade-in" alt="">
+      </div>
+    </section>
+
+    <section class="invite">
+      <div class="content">
+        <div class="logo">
+          <img src="assets/images/invite_logo.png" alt="" data-animate="flip-vertical-left">
+        </div>
+        <p class="eyebrow" data-animate="fade-in">YOU'RE INVITED TO CELEBRATE</p>
+        <p class="eyebrow sub" data-animate="fade-in">THE WEDDING OF</p>
+
+        <h1 class="names" data-animate="fade-left">Koa & Thy</h1>
+
+        <div class="divider">
+          <img src="assets/images/divider.png" data-animate="fade-in" alt="">
+        </div>
+
+        <!-- Welcome Drinks -->
+        <p class="event-label" data-animate="fade-in">WELCOME DRINKS</p>
+        <p class="event-date" data-animate="fade-in">Monday 22nd February 2027</p>
+        <p class="event-time" data-animate="fade-in">07:30 PM - 09:00 PM</p>
+        <p class="venue" data-animate="fade-in">Hèm Hội An</p>
+        <a href="https://maps.app.goo.gl/y9BHnw44ovzV3ygx9" target="_blank" class="maps-btn"
+          data-animate="fade-in">MAPS</a>
+
+        <div class="description" data-animate="fade-in">
+          <p>What to expect: A relaxed evening to settle in, catch up with familiar faces, meet a few new ones, <br> and
+            raise a glass
+            before the big day.</p>
+          <p>White & light neutral casual attire is encouraged... think linen, cotton, and effortless holiday dressing.
+          </p>
+        </div>
+
+        <div class="divider-02">
+          <img src="assets/images/divider.png" alt="">
+        </div>
+
+        <div class="section-gap" data-animate="fade-in">
+          <p class="event-label">THE CELEBRATION</p>
+          <p class="event-date">Tuesday 23rd February 2027</p>
+
+          <p class="venue">Palm Garden Hoi An</p>
+          <a href="https://maps.app.goo.gl/prvPhmA9H3buTN9C9" target="_blank" class="maps-btn"
+            data-animate="fade-in">MAPS</a>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline-badge">
+          <label for="" data-animate="fade-left">Timeline</label>
+          <!-- <img src="assets/images/timeline_outline.png" alt=""> -->
+        </div>
+
+        <div class="timeline">
+          <div class="item timeline-item">
+            <div class="icon">
+              <img src="assets/images/icons/gate.png" class="icon-animate" alt="">
+              <!-- <hr> -->
+            </div>
+            <div class="time">04:00 PM</div>
+            <div class="name">Ceremony <br>
+              <span>Join us as we exchange our vows <br> underneath the palms</span>
+            </div>
+          </div>
+          <div class="item timeline-item">
+            <div class="icon">
+              <img src="assets/images/icons/cups.png" class="icon-animate" alt="">
+              <!-- <hr> -->
+            </div>
+            <div class="time">05:00 PM</div>
+            <div class="name">
+              Cocktail Hour <br>
+              <span>
+                Take in the golden hour with a drink in hand and <br> enjoy a few bites
+                while we sneak away for a few sunset photos.
+              </span>
+            </div>
+          </div>
+          <div class="item timeline-item">
+            <div class="icon">
+              <img src="assets/images/icons/dinner.png" class="icon-animate" alt="">
+              <!-- <hr> -->
+            </div>
+            <div class="time">06:00 PM</div>
+            <div class="name">Dinner Reception <br>
+              <span>
+                Gather around the table for a shared feast, heartfelt <br> speeches
+                and moments worth savouring.
+              </span>
+
+            </div>
+          </div>
+          <div class="item timeline-item">
+            <div class="icon">
+              <img src="assets/images/icons/party.png" class="icon-animate" alt="">
+            </div>
+            <div class="time">09:30 PM</div>
+            <div class="name">After Party <br>
+              <span>
+                Grab a drink, hit the danceﬂoor and celebrate <br> with us into the night.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination">
+      <div class="content">
+        <div class="top-img" data-animate="fade-down"></div>
+        <div class="main" id="destination">
+          <div class="box-1">
+            <div class="slider-box" data-animate="fade-in">
+              <div class="title" data-animate="fade-left">The Destination</div>
+              <div class="slider">
+                <div class="swiper main-swiper">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/1.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/2.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/3.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/4.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/5.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/6.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/7.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/8.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/9.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/10.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/11.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/12.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/13.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/14.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/15.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/16.jpg" /></div>
+                  </div>
+
+                  <div class="swiper-button-next"></div>
+                  <div class="swiper-button-prev"></div>
+                </div>
+
+                <div class="swiper thumb-swiper">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/1.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/2.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/3.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/4.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/5.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/6.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/7.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/8.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/9.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/10.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/11.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/12.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/13.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/14.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/15.jpg" /></div>
+                    <div class="swiper-slide"><img
+                        src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/16.jpg" /></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="faq-box" data-animate="fade-in">
+              <div class="faq-container">
+                <div class="faq-item active">
+                  <button class="faq-header">
+                    <span>WELCOME TO HOI AN</span>
+                    <span class="icon">−</span>
+                  </button>
+                  <div class="faq-content">
+                    <p>We've always believed the best celebrations bring
+                      people together around good food, beautiful places,
+                      and the ones they love most. We can't wait to share
+                      them with you.</p>
+                  </div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-header">
+                    <span>WHY HERE</span>
+                    <span class="icon">−</span>
+                  </button>
+                  <div class="faq-content">
+                    <p>Vietnam is where Thy's story began, and where our two families first came together. It reflects
+                      so much of who we are:
+                      rich in culture, full of adventure, and never far from the sea. Hoi An is its most enchanting
+                      corner: a lantern-lit
+                      ancient town, lush tropical gardens, a golden stretch of coastline, and quite possibly the best
+                      food you'll ever eat. It
+                      has everything we love in one place.</p>
+                    <p>For many of you, this will be your first time in Vietnam, and it makes us so happy that we get to
+                      share this beautiful
+                      corner of the world with you.
+                    </p>
+                  </div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-header">
+                    <span>THE SETTING</span>
+                    <span class="icon">−</span>
+                  </button>
+                  <div class="faq-content">
+                    <p>Palm Garden Beach Resort & Spa, where lush greenery meets the sea, just moments from Hoi An
+                      Ancient Town.
+                    </p>
+                    <p>Find it here: <a href="https://maps.app.goo.gl/prvPhmA9H3buTN9C9">Palm Garden Resort Hoi An</a>
+                    </p>
+                  </div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-header">
+                    <span>FEBRUARY IN HOI AN</span>
+                    <span class="icon">−</span>
+                  </button>
+                  <div class="faq-content">
+                    <p>One of the kindest months of the year. Expect warm, sunny days around 24–26°C, with cooler
+                      evenings of 19–21°C.
+                    </p>
+                    <p>Think linen, sandals, sunscreen, and a light layer for after sunset.</p>
+                  </div>
+                </div>
+                <div class="faq-item">
+                  <button class="faq-header">
+                    <span>GETTING HERE</span>
+                    <span class="icon">−</span>
+                  </button>
+                  <div class="faq-content">
+                    <p>The closest airport is Da Nang International Airport (DAD), approximately 45 minutes from Palm
+                      Garden. From Australia,
+                      there are easy connections via Ho Chi Minh City, Hanoi, Singapore, Kuala Lumpur or Hong Kong. Once
+                      you land, Grab
+                      (Vietnam's version to Uber) is a cheap and reliable way to get around. If you'd prefer, we can
+                      help arrange private
+                      airport tranfers.
+                    </p>
+                    <p>Most nationalities can apply for a Vietnam e-Visa online at <a href="http://"
+                        target="https://evisa.gov.vn" rel="noopener noreferrer">https://evisa.gov.vn</a> - allow 3-4
+                      weeks to be safe.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="box-2">
+            <hr>
+            <div class="subtext" data-animate="fade-in">THE WEDDING OF <span>Koa and Thy</span></div>
+            <div class="divider">
+              <img src="assets/images/divider_01.png" data-animate="flip-vertical-left" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="our-story" id="story">
+      <div class="content">
+        <div class="title" data-animate="fade-left">The Story</div>
+        <div class="text" data-animate="fade-in">
+          <p>It all began at a birthday party in Sydney in 2019.</p>
+          <p>A cancelled after-party turned into hours of
+            conversation by the beach, and the beginning
+            of everything that followed.</p>
+          <p>Since then, it's been road trips, sunset picnics,
+            concerts and festivals, adventures abroad,
+            and creating a home together in Sydney. In
+            January 2026, we returned to the lookout
+            where we'd watched one of our very first sunsets, and Koa got down on one knee.</p>
+          <p>Our next chapter continues in Hoi An, and we
+            can't wait to celebrate it with all of you.</p>
+        </div>
+        <div class="group-img">
+          <div class="box-img">
+            <img src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/TheStory/1.jpg" class="couple-1"
+              data-animate="fade-in" alt="">
+          </div>
+          <div class="box-img">
+            <img src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/TheStory/2.jpg" class="couple-2"
+              data-animate="fade-in" alt="">
+          </div>
+          <div class="box-img">
+            <img src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/TheStory/3.jpg" class="couple-3"
+              data-animate="fade-in" alt="">
+          </div>
+          <div class="box-img">
+            <img src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/TheStory/4.jpg" class="couple-4"
+              data-animate="fade-in" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lookbook" id="lookbook">
+      <div class="content">
+        <div class="title" data-animate="fade-right">The Lookbook</div>
+        <div class="slider-box">
+          <div class="swiper lookbook-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/1.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/2.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/3.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/4.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/5.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/6.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/7.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/8.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/9.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/10.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/11-1.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/11-2.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/11-3.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/11-4.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/12.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/13.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/14.jpg"></div>
+              <div class="swiper-slide"><img
+                  src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/Lookbook/15.jpg"></div>
+            </div>
+          </div>
+        </div>
+        <div class="subtitle" data-animate="fade-left">FUNKY FORMAL</div>
+        <div class="text" data-animate="fade-in">
+          <p>Colour is encouraged. Think vibrant colours, modern tailoring, statement silhouettes, and elevated
+            occasion wear. This is your excuse to wear that outfit you've been saving for something special.</p>
+          <p>Kindly avoid white, ivory and bridal shades.</p>
+        </div>
+        <div class="bottom-img" data-animate="fade-down"></div>
+      </div>
+    </section>
+
+    <section class="travel-guide" id="travel">
+      <div class="content">
+        <div class="divider">
+          <img src="assets/images/divider_02.png" data-animate="flip-vertical-left" alt="">
+        </div>
+        <div class="title" data-animate="fade-in">The Travel Guide</div>
+        <div class="divider-01">
+          <img src="assets/images/divider.png" data-animate="fade-in" alt="">
+        </div>
+        <div class="subtext" data-animate="fade-in">MAKE A HOLIDAY OF IT - HOI AN REWARDS A FEW EXTRA DAYS.</div>
+        <div class="guide" data-animate="fade-in">
+          <div class="faq-container">
+            <div class="faq-item active">
+              <button class="faq-header">
+                <span>STAY</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p>Stay with us at Palm Garden Beach Resort & Spa for beachfront views, beautiful
+                  pools, and the convenience of being just steps from the celebrations. Prefer the
+                  charm of the Old Town? You'll find plenty of boutique hotels just 10–15 minutes
+                  away. As February is high season, we'd recommend booking early.</p>
+                <p>To book your stay and secure the best rate, you can email your booking request directly to the resort
+                  at: 💌 <a href="mailto:reservation@pgr.com.vn" target="_blank"
+                    rel="noopener noreferrer">reservation@pgr.com.vn</a> (Subject line: Thy & Koa Wedding)
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>EAT</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p>Bánh mì Phượng (the bánh mì that made Anthony Bourdain swoon), Morning Glory Original (Hoi An
+                  classics done right), cao lầu (Hoi An’s iconic noodle dish, found nowhere else), Nữ Eatery (modern
+                  Vietnamese in an intimate setting), and fresh seafood with your toes in the sand at An Bang Beach.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>DRINK</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p>Start your day with a Vietnamese coffee, whether it's on a rooftop overlooking Hoi An's yellow walls
+                  at Faifo Coffee, amongst the rice paddies at Roving Chillhouse, or by the
+                  beach at The Deck House. As you wander the lantern-lit streets, don't miss a cup of Mót, Hoi An's
+                  iconic lemongrass herbal tea. Come sunset, head to An Bang Beach for a drink by the sea, or end the
+                  evening with cocktails at one of our favourites: Mezcal Cocteleria, Mộng Nguyệt Cocktail Bar, Tok.
+                  Restaurant and Bar.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>SPA</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p>Post-flight massages are practically mandatory here. Hoi An is home to countless beautiful spas,
+                  making it the perfect place to unwind after your journey, with highly recommended options including
+                  Serene Spa, White Rose Spa, La Luna Spa, La Spa Hoi An.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>TAILORS</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p>Known as Vietnam's tailoring capital, Hoi An is the perfect place to have something made, whether
+                  it's a custom suit, a dress, or your Funky Formal look. Many tailors can complete garments within
+                  24–48 hours, with Bebe Tailor, Yaly Couture, and A Dong Silk among the most well-known. Arriving a
+                  couple of days before the wedding will give you plenty of time for fittings and final adjustments.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span>DO</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p>Wander the lantern-lit streets of the Old Town after dark, drift through the coconut palms on a
+                  basket boat, take a Vietnamese cooking class, or watch the sunrise over Mỹ Sơn Sanctuary. And if you
+                  have the chance, make time for the iconic Hải Vân Pass - our favourite adventure in Central Vietnam.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="note" id="before">
+      <div class="content" data-animate="fade-down">
+        <!-- <div class="logo">
+          <img src="assets/images/note_logo.png" alt="" data-animate="flip-vertical-left">
+        </div> -->
+        <div class="title" data-animate="fade-left">Before You Arrive</div>
+        <div class="subtext" data-animate="fade-in">Before you join us, we'd love you to think of your favourite (or
+          funniest) memory of us,
+          and one piece of advice, wish, or something you'd like us to carry into this next chapter.</div>
+      </div>
+    </section>
+
+    <section class="rsvp" id="rsvp">
+      <div class="content">
+        <div class="title" data-animate="fade-in">Attendance confirmation</div>
+        <div class="subtext" data-animate="fade-in">WE'D LOVE TO KNOW BY 30 NOVEMBER 2026.</div>
+        <div class="divider">
+          <img src="assets/images/divider_03.png" alt="" data-animate="flip-vertical-left">
+        </div>
+        <form id="rsvpForm" class="rsvp-form" data-animate="fade-in">
+          <div class="form-group name">
+            <p class="subtitle">
+              Your Name/s
+            </p>
+            <input type="text" id="name" name="name" placeholder="Type here" required />
+          </div>
+          <div class="form-group confirm">
+            <p class="subtitle">
+              Will you be attending the wedding?
+            </p>
+            <div class="button-group">
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-yes" name="confirm" value="Yes" checked />
+                <label for="confirm-yes" class="radio-label">
+                  YES
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-no" name="confirm" value="No" />
+                <label for="confirm-no" class="radio-label">
+                  NO
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="form-group confirm-drink">
+            <p class="subtitle">
+              Will you be attending the welcome drinks?
+            </p>
+            <div class="button-group">
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-yes-drink" name="confirm_drink" value="Yes" checked />
+                <label for="confirm-yes-drink" class="radio-label">
+                  YES
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-no-drink" name="confirm_drink" value="No" />
+                <label for="confirm-no-drink" class="radio-label">
+                  NO
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="form-group confirm-plus-joining">
+            <p class="subtitle">
+              Will your guest/plus one be joining you <br> (if applicable)?
+            </p>
+            <div class="button-group">
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-yes-plus-joining" name="confirm_plus_joining" value="Yes" checked />
+                <label for="confirm-yes-plus-joining" class="radio-label">
+                  YES
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-no-plus-joining" name="confirm_plus_joining" value="No" />
+                <label for="confirm-no-plus-joining" class="radio-label">
+                  NO
+                </label>
+              </div>
+            </div>
+          </div> -->
+          <div class="form-group dietary">
+            <p class="subtitle">
+              Dietary requirements
+            </p>
+            <input type="text" id="dietary" name="dietary" placeholder="Type here" />
+          </div>
+          <div class="form-group confirm-plus-transport">
+            <p class="subtitle">
+              Will you require transport assistance from airport? <br>
+              <i>(Available for arrivals at Da Nang International Airport on 22nd February 2027)</i>
+            </p>
+            <div class="button-group">
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-yes-plus-transport" name="confirm_plus_transport" value="Yes" checked />
+                <label for="confirm-yes-plus-transport" class="radio-label">
+                  YES
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="confirm-no-plus-transport" name="confirm_plus_transport" value="No" />
+                <label for="confirm-no-plus-transport" class="radio-label">
+                  NO
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group flight-number">
+            <p class="subtitle">
+              If yes, please provide your flight number
+            </p>
+            <input type="text" id="flight-number" name="flight_number" placeholder="Type here" />
+          </div>
+
+          <div class="form-group flight-number">
+            <p class="subtitle">
+              <i>
+                Arriving on another day? We’d be happy to connect you with a trusted driver, just let us know!
+              </i>
+            </p>
+          </div>
+
+          <div class="form-group song">
+            <p class="subtitle">
+              One song to get you on the dance floor
+            </p>
+            <input type="text" id="song" name="song" placeholder="Type here" />
+          </div>
+          <div class="form-group children">
+            <p class="subtitle">
+              Will you be bringing any children? <br> If yes, how many?
+            </p>
+            <input type="text" id="children" name="children" placeholder="Type here" />
+          </div>
+          <button type="submit" class="submit-btn" data-i18n="rsvp.submit">CONFIRM</button>
+        </form>
+
+        <div class="text" data-animate="fade-in">
+          <p>If you can't find the answer you're looking for, our wonderful wedding planner, Ý Như, is happy to help:
+            <br> <span>ynhu@gonweddingplanner.com</span> <br>
+            (GÒN Wedding Planner - she speaks English & Vietnamese).
+          </p>
+
+          <p>Thank you for making the journey to celebrate with us. Whether you're travelling from across town or <br>
+            across the world, your presence means more to us than we can say.</p>
+        </div>
+      </div>
+    </section>
+    <div class="music-box">
+      <div class="label">
+        <div id="musicLabel" class="musicLabel">Press play</div>
+      </div>
+      <div class="player" id="player-btn" aria-label="Play/Pause">
+        <img id="iconSvg" src="assets/images/cd.png" alt="Music Icon" />
+      </div>
+    </div>
+    <audio id="audio" preload="auto"
+      src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/DI%E1%BB%84M%20X%C6%AFA%20%20GUITARIST%20NH%E1%BA%ACT%20%C4%90%C3%94NG%20%20Ho%C3%A0%20t%E1%BA%A5u%20guitar%20nh%E1%BA%A1c%20Tr%E1%BB%8Bnh%20C%C3%B4ng%20S%C6%A1n.mp3"
+      loop type="audio/mpeg"></audio>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="assets/js/gsap-animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

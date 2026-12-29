@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juerelle & Giao</title>
+  <meta property="og:title" content="Juerelle & Giao" />
+  <meta property="og:description" content="27.03.2027" />
+  <meta property="og:type" content="website" />
+
+  <meta property="og:image" content="" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="400" />
+
+  <link rel="stylesheet" href="dist/css/main.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+  <!-- Language select popup - shown on first visit -->
+  <div id="langOverlay" class="lang-overlay">
+    <div class="lang-popup">
+      <div class="lang-popup-title">Chọn ngôn ngữ <br>/Select Language/</div>
+      <!-- <div class="lang-popup-subtitle">
+                Vui lòng chọn ngôn ngữ hiển thị / Please choose your preferred language
+              </div> -->
+      <div class="lang-popup-buttons">
+        <button type="button" class="lang-btn" data-lang="vi">Tiếng Việt</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Small switcher to change language any time -->
+  <div class="top-actions">
+    <button type="button" id="langSwitcher" class="lang-switcher" aria-label="Switch language"></button>
+  </div>
+
+  <div class="container">
+    <nav id="navbar">
+      <ul class="sidebar menu-items">
+        <li onclick="hideSidebar()" class="close-icon">
+          <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26">
+              <path
+                d="m249 849-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+            </svg></a>
+        </li>
+        <li><a href="#invite">THE INVITE</a></li>
+        <li><a href="#destination">THE DESTINATION</a></li>
+        <li><a href="#weddingDay">THE WEDDING DAY</a></li>
+        <li><a href="#internationalGuests">FOR INTERNATIONAL GUESTS</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="#faqs">FAQS</a></li>
+      </ul>
+      <ul class="menu-items">
+        <li class="hideOnMobile"><a href="#invite">THE <br>INVITE</a></li>
+        <li class="hideOnMobile"><a href="#destination">THE <br> DESTINATION</a></li>
+        <li class="hideOnMobile"><a href="#weddingDay">THE <br> WEDDING DAY</a></li>
+        <li class="nav-logo"><a href="#"><img src="assets/images/logo.png" alt="" data-animate="fade-down"></a></li>
+        <li class="hideOnMobile"><a href="#internationalGuests">FOR <br>INTERNATIONAL GUESTS</a></li>
+        <li class="hideOnMobile"><a href="#rsvp">RSVP</a></li>
+        <li class="hideOnMobile"><a href="#faqs">FAQS</a></li>
+        <li class="menu-button" onclick="showSidebar()">
+          <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 96 960 960" width="26">
+              <path d="M120 816v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+            </svg></a>
+        </li>
+      </ul>
+    </nav>
+    <script>
+      function showSidebar() {
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'flex'
+      }
+      function hideSidebar() {
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display = 'none'
+      }
+    </script>
+    <!-- HERO / COVER -->
+    <section class="hero">
+      <div class="content">
+        <img src="assets/images/text_of_love.png" class="of-love" alt="">
+        <img src="assets/images/couple_name.png" class="couple-name" data-animate="fade-in" alt="">
+
+        <hr>
+        <div class="text-box">
+          <div class="date" data-i18n="hero.date">
+            March 26 - 28, 2027 <br>
+            Villa aria Mui Ne, Vietnam
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination" id="destination">
+      <div class="content">
+        <div class="title" data-animate="fade-left" data-i18n="destination.title">The Destination</div>
+        <div class="slider-box" data-animate="fade-in">
+          <div class="slider">
+            <div class="swiper main-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/1.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/2.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/3.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/4.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/5.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/6.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/7.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/8.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/9.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/10.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/11.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/12.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/13.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/14.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/15.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/16.jpg" /></div>
+              </div>
+
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+
+            <div class="swiper thumb-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/1.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/2.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/3.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/4.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/5.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/6.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/7.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/8.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/9.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/10.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/11.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/12.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/13.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/14.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/15.jpg" /></div>
+                <div class="swiper-slide"><img
+                    src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/koa-thy/destination/16.jpg" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="faq-box" data-animate="fade-in">
+          <div class="faq-container">
+            <div class="faq-item active">
+              <button class="faq-header">
+                <span data-i18n="destination.welcome.title">WELCOME TO MUI NE</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p data-i18n="destination.welcome.body">Mui Ne is a coastal town in Phan Thiet City, one of the nearest
+                  coastal getaways from HCMC, and where
+                  we took our very
+                  first trip together. This time, we're returning with the people who mean the most to us, to celebrate
+                  how far we've
+                  come.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span data-i18n="destination.venue.title">THE VENUE</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content">
+                <p data-i18n="destination.venue.body">Villa Aria is a boutique beachfront resort surrounded by lush
+                  green gardens. With its outdoor
+                  swimming pool, oceanfront
+                  spaces and rooms overlooking a beautiful garden walkway, it has a cosy and intimate atmosphere, and
+                  feels like the right
+                  place for a weekend to unwind and spend time with the people we love.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span data-i18n="destination.accommodation.title">ACCOMODATION</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content" data-i18n="destination.accommodation.body">
+                <p>We've reserved the entire Villa Aria resort for two nights, so you can enjoy the weekend with ease.
+                  Whether it’s
+                  lounging by the pool, spending time by the beach or simply enjoying each other’s company, we hope
+                  you’ll have a good
+                  time and make the most of this special occasion with us.
+                </p>
+                <p>
+                  Accommodation costs are fully covered for all our wedding guests during the weekend.
+                </p>
+                <p>- <span class="bold">Check-in</span>: earliest 2:00 PM, 26 March 2027</p>
+                <p>- <span class="bold">Check-out</span>: latest 12:00 PM, 28 March 2027</p>
+                <p>If you are not staying with us for both nights, please indicate so in the RSVP section.
+                </p>
+                <p>If you'd like to stay for additional nights, check in earlier or check out later, please contact
+                  Villa Aria directly for
+                  assistance.
+                </p>
+                <p class="subtitle"><span class="bold">Villa Aria Contact Details</span></p>
+                <p><span class="bold">Phone/Whatsapp</span>: +84 (0) 977 261 506 (Ms. Truc is our point-of-contact for
+                  our group booking, please refer to her for any
+                  accomodation-related requests)</p>
+                <p><span class="bold">Email</span>: info@villaariamuine.com</p>
+                <p><span class="bold">Website</span>: <a href="http://villaariamuine.com" target="_blank"
+                    rel="noopener noreferrer">villaariamuine.com</a></p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span data-i18n="destination.resort.title">AT THE RESORT</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content" data-i18n="destination.resort.body">
+                <p>The resort also offers a few amenities to make your stay a little more enjoyable:</p>
+                <p>- <span class="bold">Breakfast</span>: Buffet breakfast is available from 7:00 AM – 9:30 AM at the
+                  resort restaurant,
+                  overlooking the ocean.
+                </p>
+                <p>- <span class="bold">Complimentary bicycles</span>: The resort has 02 bicycles available at reception
+                  for exploring Mui Ne.
+                  They’re available on a first-come, first-served basis, so please check with the reception if you’d
+                  like to use them. Alternatively, Grab is also a convenient way to get around town.
+                </p>
+                <p>- <span class="bold">Swimming pool</span>: The ocean-view swimming pool is open from 7:00 AM – 9:00
+                  PM without a lifeguard.
+                </p>
+                <p>- <span class="bold">Complimentary parking</span>: For those travelling to Villa Aria on their own,
+                  parking is available opposite
+                  the resort
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span data-i18n="destination.town.title">THE MUI NE TOWN</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content" data-i18n="destination.town.body">
+                <p>Mui Ne is a developing coastal town, and we find there's a particular charm to it in the quieter
+                  hours of the morning,
+                  when the town is just waking up. If you'd like to venture out for breakfast or a morning coffee
+                  instead of the resort
+                  buffet, here are a couple of coffee spots we discovered on our trips here.
+                </p>
+                <p><span class="bold">Lac Roastery</span> ([<a target="_blank"
+                    href="https://maps.app.goo.gl/JiuQvFg5mP6qWCdD8">Map</a>]) a small
+                  coffee shop with
+                  decent coffee options. We liked that you could sit
+                  outside on the patio,
+                  listen to the ocean and occasionally enjoy the company of the shop’s resident cat.
+                </p>
+                <p><span class="bold">Roots</span> ([<a href="https://maps.app.goo.gl/Ak9UTVhfqx7Huvem7" target="_blank"
+                    rel="noopener noreferrer">Map</a>)] a cute little brunch spot a little further up the hillside in
+                  Mui Ne. The brunch
+                  options are pretty good,
+                  and we enjoyed sitting under its glass roof.
+                </p>
+                <p>As for the evening, since the town is still developing, we’ve had a little trouble finding cocktail
+                  spots that we really
+                  like. If you fancy grabbing a drink after dinner, we find <span class="bold">Modjo</span> ([<a
+                    href="https://maps.app.goo.gl/ujtHmXmS3bD7jjB3A" target="_blank" rel="noopener noreferrer">Map</a>
+                  ]) to be a safe bet.
+                </p>
+                <p>
+                  For more recommendations and things to explore around Phan Thiet, have a look at the <span
+                    class="bold highlight">For International
+                    Guests</span> section,
+                  thoughtfully put together by our wedding planner.
+
+                </p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header">
+                <span data-i18n="destination.weather.title">MARCH IN MUI NE</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content" data-i18n="destination.weather.body">
+                <p>March is one of the sunniest times of the year in Mui Ne. Expect warm, bright days with temperatures
+                  around <span class="bold">30–32°C</span>, while evenings are more pleasant and mild at around <span
+                    class="bold">23–25°C</span>. Rainfall is minimal, with
+                  gentle coastal breezes adding a refreshing touch to the warm seaside air.
+                </p>
+                <p>We recommend lightweight, breathable fabrics, along with sunglasses and sunscreen. A light layer may
+                  also come in handy
+                  for the evening.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp" id="rsvp">
+      <div class="content">
+        <div class="title" data-animate="fade-in" data-i18n="rsvp.title">Attendance confirmation
+        </div>
+        <form id="rsvpForm" class="rsvp-form" data-animate="fade-in">
+          <p class="form-intro" data-i18n="rsvp.intro">If you're attending our wedding weekend with additional guests,
+            please make sure each
+            guest completes a separate RSVP form so we can keep track of everyone's attendance and preferences.</p>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.guest.title">Guest Information</h2>
+            <div class="form-field">
+              <label for="guestName" data-i18n="rsvp.guest.name">Who is filling out this form?</label>
+              <input id="guestName" name="name" type="text" placeholder="Type box"
+                data-i18n-placeholder="rsvp.placeholder.type" required>
+            </div>
+            <fieldset class="form-field">
+              <legend data-i18n="rsvp.guest.for">Whose RSVP are you completing?</legend>
+              <div class="choice-buttons">
+                <label class="choice-button is-selected"><input type="radio" name="rsvp_for" value="Myself"
+                    checked><span data-i18n="rsvp.guest.myself">Myself</span></label>
+                <label class="choice-button"><input type="radio" name="rsvp_for" value="On behalf of someone else"><span
+                    data-i18n="rsvp.guest.other">On behalf of someone else</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.attendance.title">Attendance</h2>
+            <p class="field-prompt" data-i18n="rsvp.attendance.prompt">Please check the events you will be attending:
+            </p>
+            <div class="option-list">
+              <label><input type="checkbox" name="events" value="Welcome Dinner, Friday 26th March 2027"><span
+                  data-i18n="rsvp.attendance.welcome">Friday,
+                  26th Mar 2027 | Welcome Dinner</span></label>
+              <label><input type="checkbox" name="events"
+                  value="Afternoon Tea & Getting Ready, Saturday 27th March 2027"><span
+                  data-i18n="rsvp.attendance.gettingReady">Saturday, 27th Mar 2027 |
+                  Afternoon Tea &amp; Getting Ready</span></label>
+              <label><input type="checkbox" name="events" value="The Celebration, Saturday 27th March 2027"><span
+                  data-i18n="rsvp.attendance.celebration">Saturday, 27th Mar 2027 | The
+                  Celebration</span></label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.accommodation.title">Accommodation</h2>
+            <fieldset class="form-field">
+              <legend data-i18n="rsvp.accommodation.prompt">Will you be staying at Villa Aria with us for the wedding
+                weekend? <br> (26–28 March 2027)
+              </legend>
+              <div class="option-list">
+                <label><input type="radio" name="accommodation" value="Both nights"><span
+                    data-i18n="rsvp.accommodation.both">Yes, I'll be staying at Villa
+                    Aria for both nights (26–28 Mar)</span></label>
+                <label><input type="radio" name="accommodation" value="Friday night"><span
+                    data-i18n="rsvp.accommodation.friday">I'll only be staying for
+                    Friday 26th Mar</span></label>
+                <label><input type="radio" name="accommodation" value="Saturday night"><span
+                    data-i18n="rsvp.accommodation.saturday">I'll only be staying for
+                    Saturday 27th Mar</span></label>
+                <label><input type="radio" name="accommodation" value="No, not staying back"><span
+                    data-i18n="rsvp.accommodation.noStay">No, I won't be
+                    staying back</span></label>
+                <label><input type="radio" name="accommodation" value="Arranging own accommodation"><span
+                    data-i18n="rsvp.accommodation.ownStay">No, I'll be
+                    arranging my own accommodation</span></label>
+              </div>
+            </fieldset>
+            <div class="form-field">
+              <label for="accommodationRequests" data-i18n="rsvp.accommodation.requests">Do you have any specific
+                accommodation requests? (optional)</label>
+              <input id="accommodationRequests" name="accommodation_requests" type="text" placeholder="Type box"
+                data-i18n-placeholder="rsvp.placeholder.type">
+            </div>
+            <div class="contact-details">
+              <p data-i18n="rsvp.accommodation.contact">Villa Aria Contact Details:</p>
+              <ul data-i18n="rsvp.accommodation.contact.detail">
+                <li>Phone/Whatsapp: +84 (0) 977 261506<br><em>(Ms. Truc is our point-of-contact for our group booking,
+                    please refer to her for any accommodation-related requests)</em></li>
+                <li>Email: info@villaariamuine.com</li>
+                <li>Website: villaariamuine.com</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.transport.title">Transportation</h2>
+            <p class="field-prompt"><span data-i18n="rsvp.transport.prompt">How will you be travelling?</span> <em
+                data-i18n="rsvp.transport.freeNote">(The coach transfer will be free)</em></p>
+            <div class="transport-leg">
+              <p class="transport-route" data-i18n="rsvp.transport.outbound">Ho Chi Minh City to Phan Thiet?</p>
+              <div class="choice-buttons choice-buttons--row">
+                <label class="choice-button is-selected"><input type="radio" name="transport_to_phantiet"
+                    value="Shared coach transfer"><span data-i18n="rsvp.transport.shared">Shared coach
+                    transfer</span></label>
+                <label class="choice-button"><input type="radio" name="transport_to_phantiet"
+                    value="I'll arrange my own"><span data-i18n="rsvp.transport.own">I'll arrange my own</span></label>
+                <label class="choice-button"><input type="radio" name="transport_to_phantiet" value="Other"><span
+                    data-i18n="rsvp.transport.other">Other
+                    (please specify)</span></label>
+              </div>
+              <input class="transport-note" type="text" name="transport_to_note"
+                placeholder="Please note your departure/arrival times" data-i18n-placeholder="rsvp.transport.times"
+                aria-label="Ho Chi Minh City to Phan Thiet departure or arrival times">
+            </div>
+            <div class="transport-leg">
+              <p class="transport-route" data-i18n="rsvp.transport.return">Phan Thiet to Ho Chi Minh City?</p>
+              <div class="choice-buttons choice-buttons--row">
+                <label class="choice-button is-selected"><input type="radio" name="transport_to_hcmc"
+                    value="Shared coach transfer"><span data-i18n="rsvp.transport.shared">Shared coach
+                    transfer</span></label>
+                <label class="choice-button"><input type="radio" name="transport_to_hcmc"
+                    value="I'll arrange my own"><span data-i18n="rsvp.transport.own">I'll arrange my own</span></label>
+                <label class="choice-button"><input type="radio" name="transport_to_hcmc" value="Other"><span
+                    data-i18n="rsvp.transport.other">Other
+                    (please specify)</span></label>
+              </div>
+              <input class="transport-note" type="text" name="transport_return_note"
+                placeholder="Please note your departure/arrival times" data-i18n-placeholder="rsvp.transport.times"
+                aria-label="Phan Thiet to Ho Chi Minh City departure or arrival times">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.dinner.title">Reception Dinner</h2>
+            <div class="form-field">
+              <label for="dietary" data-i18n="rsvp.dinner.dietary">Do you have any dietary restrictions or food
+                allergies?</label>
+
+              <div class="choice-buttons">
+                <label class="choice-button is-selected"><input type="radio" name="dietary" value="No" checked><span
+                    data-i18n="rsvp.dinner.dietary.no">No</span></label>
+                <label class="choice-button"><input type="radio" name="dietary" value="Yes"><span
+                    data-i18n="rsvp.dinner.dietary.yes">Yes (please specify)</span></label>
+              </div>
+            </div>
+            <fieldset class="form-field menu-options">
+              <legend data-i18n="rsvp.dinner.menu">Choose your reception dinner menu:</legend>
+              <p class="menu-course" data-i18n="rsvp.dinner.starter">Starter</p>
+              <div class="option-list">
+                <label><input type="radio" name="starter" value="Grilled mussels with lemongrass and galangal"><span
+                    data-i18n="rsvp.dinner.starter.mussels">Grilled mussels with lemongrass and
+                    galangal</span></label>
+                <label><input type="radio" name="starter" value="Chargrilled squid with mint sauce"><span
+                    data-i18n="rsvp.dinner.starter.squid">Chargrilled
+                    squid with mint sauce</span></label>
+                <label><input type="radio" name="starter" value="Grilled pork with papaya salad"><span
+                    data-i18n="rsvp.dinner.starter.pork">Grilled pork with
+                    papaya salad</span></label>
+              </div>
+              <p class="menu-course" data-i18n="rsvp.dinner.main">Second Main</p>
+              <div class="option-list">
+                <label><input type="radio" name="main_course"
+                    value="Grilled chicken in Thai sauce, bamboo charcoal noodles and radish salad"><span
+                    data-i18n="rsvp.dinner.main.chicken">Grilled
+                    chicken in Thai sauce, bamboo charcoal noodles and radish salad</span></label>
+                <label><input type="radio" name="main_course"
+                    value="Yaki miso cobia with zucchini and roasted potatoes"><span
+                    data-i18n="rsvp.dinner.main.cobia">Yaki miso cobia with zucchini and
+                    roasted potatoes</span></label>
+                <label><input type="radio" name="main_course"
+                    value="Braised tiger prawn in chili sauce with rice and French beans"><span
+                    data-i18n="rsvp.dinner.main.prawn">Braised tiger prawn in
+                    chili sauce with rice and French beans</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.beauty.title">Beauty Services</h2>
+            <fieldset class="form-field">
+              <legend data-i18n="rsvp.beauty.prompt">Would you like to use any of our beauty services?</legend>
+              <div class="option-list">
+                <label><input type="checkbox" name="beauty_services" value="Makeup only"><span
+                    data-i18n="rsvp.beauty.makeup">Makeup
+                    only</span></label>
+                <label><input type="checkbox" name="beauty_services" value="Hairstyling only"><span
+                    data-i18n="rsvp.beauty.hair">Hairstyling
+                    only</span></label>
+                <label><input type="checkbox" name="beauty_services" value="Both Makeup & Hairstyling"><span
+                    data-i18n="rsvp.beauty.both">Both Makeup
+                    &amp; Hairstyling</span></label>
+                <label><input type="checkbox" name="beauty_services" value="Nail Services"><span
+                    data-i18n="rsvp.beauty.nails">Nail
+                    Services</span></label>
+                <label><input type="checkbox" name="beauty_services" value="All of the above"><span
+                    data-i18n="rsvp.beauty.all">All of the
+                    above</span></label>
+                <label><input type="checkbox" name="beauty_services" value="I'm all good, thank you!"><span
+                    data-i18n="rsvp.beauty.none">I'm all
+                    good, thank you!</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="form-field">
+              <legend data-i18n="rsvp.beauty.sensitivities">Do you have any skin sensitivities or allergies to cosmetic
+                products?</legend>
+              <div class="option-list">
+                <label><input type="checkbox" name="skin_sensitivities" value="Sensitive skin"><span
+                    data-i18n="rsvp.beauty.sensitiveSkin">Sensitive
+                    skin</span></label>
+                <label><input type="checkbox" name="skin_sensitivities" value="Fragrance"><span
+                    data-i18n="rsvp.beauty.fragrance">Fragrance</span></label>
+                <label><input type="checkbox" name="skin_sensitivities" value="Skincare products"><span
+                    data-i18n="rsvp.beauty.skincare">Skincare
+                    products</span></label>
+                <label><input type="checkbox" name="skin_sensitivities" value="Makeup products"><span
+                    data-i18n="rsvp.beauty.makeupProducts">Makeup
+                    products</span></label>
+                <label><input type="checkbox" name="skin_sensitivities" value="No, thank you"><span
+                    data-i18n="rsvp.beauty.noSensitivity">No, thank
+                    you</span></label>
+              </div>
+              <input type="text" name="skin_sensitivities_other" placeholder="Other (please specify)"
+                data-i18n-placeholder="rsvp.placeholder.other" aria-label="Other skin sensitivities or allergies">
+            </fieldset>
+          </div>
+
+          <div class="form-section">
+            <h2 data-i18n="rsvp.notes.title">Additional Notes</h2>
+            <div class="form-field">
+              <label for="additionalNotes" data-i18n="rsvp.notes.prompt">Is there anything else you'd like us to
+                know?</label>
+              <textarea id="additionalNotes" name="additional_notes" rows="1" placeholder="Type box"
+                data-i18n-placeholder="rsvp.placeholder.type"></textarea>
+            </div>
+          </div>
+
+          <button class="submit-btn" type="submit" data-i18n="rsvp.confirm">Confirm</button>
+          <div class="text-thank" data-animate="fade-in-end">
+            <p>Thank you for making the journey to celebrate with us. <br>
+              Whether you're travelling from across town or across the world, <br>
+              your presence means more to us than we can say.
+            </p>
+          </div>
+        </form>
+
+      </div>
+    </section>
+    <div class="music-box">
+      <div class="label">
+        <div id="musicLabel" class="musicLabel">Press play</div>
+      </div>
+      <div class="player" id="player-btn" aria-label="Play/Pause">
+        <img id="iconSvg" src="assets/images/cd.png" alt="Music Icon" />
+      </div>
+    </div>
+    <audio id="audio" preload="auto"
+      src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/DI%E1%BB%84M%20X%C6%AFA%20%20GUITARIST%20NH%E1%BA%ACT%20%C4%90%C3%94NG%20%20Ho%C3%A0%20t%E1%BA%A5u%20guitar%20nh%E1%BA%A1c%20Tr%E1%BB%8Bnh%20C%C3%B4ng%20S%C6%A1n.mp3"
+      loop type="audio/mpeg"></audio>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="assets/js/gsap-animations.js"></script>
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
