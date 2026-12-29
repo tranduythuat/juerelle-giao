@@ -1,0 +1,434 @@
+@use "../variables" as *;
+
+.invite {
+    width: 100%;
+    color: $text-color;
+    text-align: center;
+
+    .content {
+        background:
+            url('../../assets/images/invite_bg.png') repeat center / cover,
+            url('../../assets/images/base_bg.png') repeat center / 105%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 10% 0;
+        width: 100%;
+    }
+
+    .invite-intro {
+        font-family: $font-lora;
+        font-size: 21px;
+        line-height: 1.5;
+        margin: 0 0 3%;
+        text-transform: uppercase;
+    }
+
+    h2 {
+        font-family: $font-NotoSerifKRExtraLight;
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: .02em;
+        margin: 0 0 2%;
+    }
+
+    .couple-name {
+        display: block;
+        height: auto;
+        margin: 0 auto;
+        max-width: 710px;
+        width: 100%;
+    }
+
+    .divider {
+        img {
+            max-width: 132px;
+        }
+    }
+
+    .invite-date {
+        font-family: $font-NotoSerifKRExtraLight;
+        font-size: 32px;
+        line-height: 1.4;
+        margin: 1% 0 5%;
+        padding-top: 2%;
+
+        span {
+            padding: 0 .15em;
+        }
+    }
+
+    .event-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 auto;
+        max-width: 1069px;
+        // row-gap: 15%;
+        width: 100%;
+    }
+
+    .event-item {
+        padding: 5%;
+        margin: 5% 0;
+
+        &:nth-child(2) {
+            background-color: #fdf7e0ff;
+            border-radius: 5%;
+        }
+
+        &:nth-child(4) {
+            border-left: 1px solid rgba(#a8875aff, .55);
+        }
+    }
+
+    .event-icon {
+        display: block;
+        margin: 0 auto 3%;
+        object-fit: contain;
+        height: auto;
+        width: 46px;
+    }
+
+    .event-day,
+    .event-item h3,
+    .event-time,
+    .event-location {
+        font-family: $font-NotoSerifKRExtraLight;
+        margin: 0;
+    }
+
+    .event-day,
+    .event-item h3 {
+        font-size: 21px;
+        line-height: 1.45;
+    }
+
+    .event-item h3 {
+        font-weight: 700;
+    }
+
+    .event-divider {
+        background: rgba(#a8875aff, .6);
+        display: block;
+        height: 1px;
+        margin: 4% auto;
+        width: 40px;
+    }
+
+    .event-time,
+    .event-location {
+        font-size: 18px;
+        line-height: 1.6;
+        font-family: $font-MontserratRegular;
+    }
+
+    .event-actions {
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        margin: 2% auto 0;
+        width: fit-content;
+    }
+
+    .event-details-btn,
+    .event-map-btn {
+        align-items: center;
+        background: rgba(255, 255, 255, .45);
+        border: 1px solid rgba($text-color, .8);
+        border-radius: 999px;
+        color: $text-color;
+        cursor: pointer;
+        display: flex;
+        font-family: $font-SVG-gothamBook;
+        font-size: 15px;
+        gap: 8px;
+        justify-content: center;
+        line-height: 1.25;
+        min-width: 165px;
+        padding: 5px 13px;
+        text-decoration: none;
+        transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+
+        &:hover,
+        &:focus-visible {
+            background: $text-color;
+            border-color: $text-color;
+            color: #fff;
+        }
+    }
+
+    .event-details-btn span:last-child {
+        font-size: 13px;
+        margin-left: 3px;
+    }
+
+    .event-map-btn {
+        min-width: 145px;
+    }
+
+    .celebration-card {
+        background: #fff9ed;
+        border-radius: 28px;
+        max-width: 860px;
+        padding: 2% 0 1.5%;
+        width: 100%;
+
+        h3,
+        p {
+            font-family: $font-NotoSerifKRExtraLight;
+            font-size: 21px;
+            margin: 0;
+        }
+
+        h3 {
+            font-weight: 700;
+            margin-bottom: 1%;
+        }
+
+        span {
+            padding: 0 .35em;
+        }
+
+        .event-details-btn {
+            margin: 2% auto 0;
+        }
+    }
+
+    .celebration-location {
+        font-family: $font-NotoSerifKRExtraLight;
+        font-size: 21px;
+        letter-spacing: .05em;
+        margin: 3% 0 3%;
+    }
+
+    .maps-link {
+        border: 1px solid #8dc4e8;
+        border-radius: 9px;
+        color: #438fc2;
+        background-color: #fff;
+        align-items: center;
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+        font-family: $font-SVG-gothamBook;
+        font-size: 21px;
+        letter-spacing: .04em;
+        line-height: 1.6;
+        max-width: 270px;
+        text-decoration: none;
+        width: 100%;
+    }
+
+    @media (max-width: 1282px) {
+        .invite-intro {
+            font-size: calc((21 / 1282) * 100vw);
+        }
+
+        h2 {
+            font-size: calc((32 / 1282) * 100vw);
+        }
+
+        .couple-name {
+            max-width: calc((710 / 1282) * 100vw);
+        }
+
+        .divider {
+            img {
+                max-width: calc((132 / 1282) * 100vw);
+            }
+        }
+
+        .invite-date {
+            font-size: calc((32 / 1282) * 100vw);
+        }
+
+        .event-grid {
+            max-width: calc((1069 / 1282) * 100vw);
+        }
+
+        .event-icon {
+            width: calc((46 / 1282) * 100vw);
+        }
+
+        .event-day,
+        .event-item h3 {
+            font-size: calc((21 / 1282) * 100vw);
+        }
+
+        .event-divider {
+            width: calc((40 / 1282) * 100vw);
+        }
+
+        .event-time,
+        .event-location {
+            font-size: calc((18 / 1282) * 100vw);
+        }
+
+        .event-details-btn,
+        .event-map-btn {
+            font-size: calc((15 / 1282) * 100vw);
+            min-width: calc((165 / 1282) * 100vw);
+        }
+
+        .event-map-btn {
+            min-width: calc((145 / 1282) * 100vw);
+        }
+
+        .celebration-card {
+            max-width: calc((860 / 1282) * 100vw);
+
+            h3,
+            p {
+                font-size: calc((21 / 1282) * 100vw);
+            }
+        }
+
+        .celebration-location {
+            font-size: calc((21 / 1282) * 100vw);
+        }
+
+        .maps-link {
+            font-size: calc((21 / 1282) * 100vw);
+            max-width: calc((270 / 1282) * 100vw);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .content {
+            min-height: auto;
+            padding: 42px 7% 52px;
+        }
+
+        .invite-intro {
+            margin-bottom: 18px;
+            font-size: calc((12 / 600) * 100vw);
+        }
+
+        h2 {
+            margin-bottom: 18px;
+        }
+
+        .divider {
+            img {
+                max-width: calc((80 / 600) * 100vw);
+            }
+        }
+
+        .couple-name {
+            width: 82%;
+        }
+
+        .invite-date {
+            margin: 2% 0 6%;
+            padding-top: 10px;
+        }
+
+        .event-grid {
+            margin-bottom: 34px;
+            row-gap: 10px;
+        }
+
+        .event-item {
+            // padding: 0 8px;
+        }
+
+        .event-item:nth-child(2) {
+            border-left: 0;
+        }
+
+        .event-icon {
+            height: 24px;
+            margin-bottom: 10px;
+            width: 24px;
+        }
+
+        .event-day,
+        .event-item h3 {
+            font-size: clamp(9px, 2.4vw, 13px);
+        }
+
+        .event-time,
+        .event-location {
+            font-size: clamp(9px, 2.2vw, 12px);
+        }
+
+        .event-actions {
+            gap: 5px;
+            margin-top: 3%;
+        }
+
+        .event-details-btn,
+        .event-map-btn {
+            font-size: 10px;
+            min-width: 118px;
+            padding: 4px 8px;
+        }
+
+        .celebration-card {
+            border-radius: 20px;
+            padding: 16px 10px;
+        }
+
+        .celebration-card h3,
+        .celebration-card p,
+        .celebration-location {
+            font-size: clamp(10px, 2.5vw, 14px);
+        }
+
+        .maps-link {
+            font-size: 11px;
+            max-width: 190px;
+        }
+    }
+}
+
+.swal2-popup.invite-detail-popup {
+    background: #fffdf8;
+    border: 1px solid rgba($text-color, .18);
+    border-radius: 18px;
+    color: $text-color;
+    max-width: min(520px, calc(100vw - 32px));
+    padding: 30px;
+}
+
+.invite-detail-title {
+    color: $title-color;
+    font-family: $font-lora;
+    font-size: 24px;
+}
+
+.invite-detail-body {
+    color: $text-color;
+    font-family: $font-MontserratRegular;
+    font-size: 16px;
+    line-height: 1.65;
+    text-align: left;
+
+    p {
+        margin: 0 0 12px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        &.bold {
+            font-family: $font-MontserratBold;
+        }
+
+        .bold {
+            font-family: $font-MontserratMedium;
+            font-weight: 600;
+        }
+    }
+}
+
+.invite-detail-close {
+    background: $text-color;
+    border: 0;
+    border-radius: 999px;
+    color: #fff;
+    cursor: pointer;
+    font-family: $font-SVG-gothamBook;
+    padding: 9px 28px;
+}

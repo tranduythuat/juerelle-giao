@@ -16,6 +16,44 @@
     ====================================================== */
 
   function initSwiper() {
+    const storyMain = document.querySelector(".story-main-swiper");
+    if (storyMain) {
+      new Swiper(storyMain, {
+        slidesPerView: 1,
+        slidesPerView: "auto",
+        speed: 1500,
+        spaceBetween: 0,
+        loop: true,
+        pagination: {
+          el: storyMain.querySelector(".story-main-pagination"),
+          clickable: true,
+        },
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: false,
+          reverseDirection: false,
+        },
+      });
+    }
+
+    const storyGallery = document.querySelector(".story-gallery-swiper");
+    if (storyGallery) {
+      new Swiper(storyGallery, {
+        loop: true,
+        slidesPerView: "auto",
+        spaceBetween: 22,
+        speed: 5500,
+        allowTouchMove: true,
+        autoplay: {
+          delay: 0,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: false,
+          reverseDirection: false,
+        },
+      });
+    }
+
     const thumbSwiper = new Swiper(".thumb-swiper", {
       spaceBetween: 10,
       slidesPerView: 5,
@@ -674,6 +712,33 @@
     }
   }
 
+  function initInviteDetails() {
+    document.querySelectorAll(".event-details-btn").forEach((button) => {
+      button.addEventListener("click", () => {
+        if (!window.Swal) return;
+        const lang = document.documentElement.lang === "vi" ? "vi" : "en";
+        const detailKey = button.dataset.eventDetail;
+        const template = document.querySelector(
+          `template[data-invite-detail="${detailKey}"][data-language="${lang}"]`
+        );
+        if (!template) return;
+
+        Swal.fire({
+          title: template.dataset.title,
+          html: template.innerHTML,
+          confirmButtonText: lang === "vi" ? "Đóng" : "Close",
+          buttonsStyling: false,
+          customClass: {
+            popup: "invite-detail-popup",
+            title: "invite-detail-title",
+            htmlContainer: "invite-detail-body",
+            confirmButton: "invite-detail-close",
+          },
+        });
+      });
+    });
+  }
+
   function initNavScrollState() {
     const nav = document.querySelector('nav');
     if (!nav) return;
@@ -810,6 +875,7 @@
     initTimeline();
     initFAQ();
     initRSVP();
+    initInviteDetails();
     initNavScrollState();
     initClickScrollMenu();
     // startCountdown(new Date("2026-03-06T16:00:00"));

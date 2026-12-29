@@ -2,6 +2,43 @@
 window.translations = {
   en: {
     "hero.date": `March 26 - 28, 2027 <br> Villa aria Mui Ne, Vietnam`,
+
+    "invite.intro": "OUR STORY BROUGHT US HERE, AND WE'D LOVE FOR YOU TO BE PART OF",
+    "invite.title": "OUR WEDDING CELEBRATION",
+    "invite.date.range": "March 26 – 28, 2027",
+    "invite.date.venue": "Villa Aria Mui Ne",
+    "invite.venue": "Villa Aria Mui Ne",
+    "invite.action.details": "View Details",
+    "invite.action.map": "View Map",
+    "invite.departure.date": "FRIDAY, 26 MARCH",
+    "invite.departure.title": "DEPARTURE & CHECK-IN",
+    "invite.departure.time": "11:00 AM – 2:00 PM",
+    "invite.departure.location": "Saigon Opera House",
+    "invite.welcome.date": "FRIDAY, 26 MARCH",
+    "invite.welcome.title": "WELCOME DINNER",
+    "invite.welcome.time": "06:00 PM – Late",
+    "invite.welcome.location": "Good Morning Italian Restaurant",
+    "invite.tea.date": "SATURDAY, 27 MARCH",
+    "invite.tea.title": "AFTERNOON TEA",
+    "invite.tea.time": "01:00 PM – 02:00 PM",
+    "invite.gettingReady.date": "SATURDAY, 27 MARCH",
+    "invite.gettingReady.title": "GETTING READY TOGETHER",
+    "invite.gettingReady.time": "12:00 PM – 03:00 PM",
+    "invite.celebration.title": "THE CELEBRATION",
+    "invite.celebration.time": "04:30 PM – LATE",
+    "invite.celebration.date": "SATURDAY, 27 MARCH",
+
+    "ourstory.copy": `
+      <p>Perhaps the best way to describe our love is through the things we both adore: the warmth of the sun, the
+        respite of the shade and the shimmer of the sea.</p>
+      <p>A love that feels comforting and refreshing at the same time.</p>
+    `,
+    "ourstory.text": `
+      <p>For Juerelle, he knew almost immediately that he had found someone special.</p>
+      <p>For Giao, it was a gentle feeling that grew with time, through little moments, thoughtful gestures and
+        the comfort of knowing she had found someone who truly understood and accepted her.</p>
+    `,
+
     "destination.title": "The Destination",
     "destination.welcome.title": "Welcome to Mui Ne",
     "destination.welcome.body": "Mui Ne is a coastal town in Phan Thiet City, one of the nearest coastal getaways from Ho Chi Minh City, and where we took our very first trip together. This time, we're returning with the people who mean the most to us, to celebrate how far we've come.",
@@ -153,6 +190,40 @@ window.translations = {
   },
   vi: {
     "hero.date": `26 - 28 Tháng 3, 2027 <br> Villa Aria Mũi Né, Việt Nam`,
+    "invite.intro": "CÂU CHUYỆN TÌNH YÊU ĐÃ ĐƯA CHÚNG TÔI ĐẾN KHOẢNH KHẮC NÀY, <br> VÀ CHÚNG TÔI RẤT MONG BẠN SẼ CÙNG GÓP MẶT TẠI",
+    "invite.title": "LỄ CƯỚI CỦA CHÚNG TÔI",
+    "invite.date.range": "26 – 28 Tháng 3, 2027",
+    "invite.date.venue": "Villa Aria Mũi Né",
+    "invite.venue": "Villa Aria Mũi Né",
+    "invite.action.details": "Xem chi tiết",
+    "invite.action.map": "Xem bản đồ",
+    "invite.departure.date": "THỨ 6, NGÀY 26 THÁNG 3",
+    "invite.departure.title": "DI CHUYỂN TỚI MUI NE & CHECKIN",
+    "invite.departure.time": "11:00 AM – 02:00 PM",
+    "invite.departure.location": "Saigon Opera House",
+    "invite.welcome.date": "THỨ 6, NGÀY 26 THÁNG 3",
+    "invite.welcome.title": "TIỆC CHÀO ĐÓN",
+    "invite.welcome.time": "06:00 PM - 10:00 PM",
+    "invite.welcome.location": "Good Morning Italian Restaurant",
+    "invite.tea.date": "THỨ 7, NGÀY 27 THÁNG 3",
+    "invite.tea.title": "TRÀ CHIỀU",
+    "invite.tea.time": "01:00 PM – 02:00 PM",
+    "invite.gettingReady.date": "THỨ 7, NGÀY 27 THÁNG 3",
+    "invite.gettingReady.title": "CÙNG NHAU CHUẨN BỊ",
+    "invite.gettingReady.time": "12:00 PM – 03:00 PM",
+    "invite.celebration.title": "NGÀY TRỌNG ĐẠI",
+    "invite.celebration.time": "04:30 PM – KHUYA",
+    "invite.celebration.date": "THỨ 7, NGÀY 27 THÁNG 3",
+    "ourstory.copy": `
+      <p>Có lẽ cách đẹp nhất để diễn tả tình yêu của chúng tôi chính là thông qua những điều mà cả hai cùng yêu thích: hơi ấm dịu dàng của ánh mặt trời, cảm giác bình yên khi tìm thấy bóng râm và ánh biển lấp lánh dưới nắng.</p>
+      <p>Một tình yêu vừa mang đến cảm giác ấm áp, thân thuộc, vừa tươi mới và đầy sức sống.</p>
+    `,
+    "ourstory.text": `
+      <p>Với Juerelle, anh gần như ngay lập tức nhận ra mình đã tìm thấy một người đặc biệt.</p>
+      <p> Còn với Giao, đó là một cảm xúc dịu dàng lớn dần theo thời gian, qua những khoảnh khắc nhỏ bé, những cử chỉ quan tâm tinh tế và sự an yên khi biết rằng cô đã tìm thấy một người thực sự thấu hiểu và chấp nhận con người mình.
+</p>
+    `,
+
     "destination.title": "The Destination",
     "destination.welcome.title": "WELCOME TO PHAN THIẾT",
     "destination.welcome.body": "Mũi Né là một thị trấn ven biển thuộc thành phố Phan Thiết, một trong những điểm nghỉ dưỡng biển gần TP. Hồ Chí Minh. Đây cũng chính là nơi chúng tôi đã có chuyến đi đầu tiên cùng nhau. Và lần này, chúng tôi trở lại nơi đây cùng những người thân yêu nhất, để cùng nhìn lại hành trình đã qua và kỷ niệm chặng đường tuyệt đẹp mà cả hai đã đi cùng nhau.",
