@@ -885,6 +885,9 @@ nav .sidebar a {
 .invite .celebration-card .event-details-btn {
   margin: 2% auto 0;
 }
+.invite .celebration-card.second {
+  background: none;
+}
 .invite .celebration-location {
   font-family: "NotoSerifKRExtraLight", sans-serif;
   font-size: 21px;
@@ -1906,6 +1909,770 @@ nav .sidebar a {
   }
 }
 
+.international {
+  color: #324372;
+  width: 100%;
+}
+.international .content {
+  background: url("../../assets/images/base_bg.png") repeat center/105%;
+  padding: 0 0 7%;
+  width: 100%;
+}
+.international .international-hero {
+  align-items: center;
+  background: url("../../assets/images/international_top_img.png") center 48%/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  padding: 1% 2%;
+  align-items: flex-end;
+  text-align: center;
+  aspect-ratio: 500/250;
+}
+.international .international-hero h2 {
+  color: #40558c;
+  font-family: "PinyonScript", sans-serif;
+  font-size: 100px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+}
+.international .international-intro {
+  color: rgba(50, 67, 114, 0.53);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.65;
+  margin: 5% auto 0;
+  max-width: 1000px;
+  padding: 0%;
+  text-align: center;
+}
+.international .arrival-map {
+  margin: 5% auto;
+  max-width: 1000px;
+  width: 86%;
+}
+.international .arrival-map img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+.international .international-divider {
+  background: rgba(168, 135, 90, 0.55);
+  height: 1px;
+  margin: 0 auto 3%;
+  width: min(34%, 340px);
+}
+.international .arrival-section {
+  margin: 0 auto;
+  max-width: 1050px;
+  width: 86%;
+}
+.international .arrival-heading {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  margin-bottom: 3%;
+}
+.international .arrival-heading img {
+  height: auto;
+  object-fit: contain;
+  width: clamp(35px, 5vw, 58px);
+}
+.international .arrival-heading h3 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+}
+.international .arrival-summary {
+  color: rgba(50, 67, 114, 0.52);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.7;
+  margin: 0 auto 3%;
+  max-width: 850px;
+  text-align: center;
+}
+.international .arrival-info-card {
+  background: #fdf7e0;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 38px;
+  display: grid;
+  gap: 7%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin: 0 auto;
+  max-width: 1050px;
+  padding: 4%;
+  width: 100%;
+}
+.international .arrival-info-card ul {
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.85;
+  margin: 0;
+  padding-left: 2%;
+  text-align: left;
+}
+.international .arrival-info-card ul ul {
+  padding-left: 2%;
+  list-style: none;
+}
+.international .arrival-note {
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.85;
+  margin: 0;
+  text-align: justify;
+}
+.international .arrival-note strong {
+  font-weight: 500;
+}
+.international .before-travel {
+  background: url("../../assets/images/before_travel_bg.png") no-repeat top right/48%, url("../../assets/images/blue_bg.png") no-repeat center/105%;
+  align-items: start;
+  display: grid;
+  gap: 8%;
+  grid-template-columns: minmax(220px, 0.72fr) minmax(0, 1.28fr);
+  margin: 9% auto 9%;
+  padding: 5% 6%;
+  width: 100%;
+}
+.international .before-travel-image {
+  aspect-ratio: 0.72;
+  border-radius: 220px 220px 0 0;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+.international .before-travel .faq-box {
+  color: #324372;
+  display: block;
+  padding: 0;
+  width: 100%;
+}
+.international .before-travel .faq-box > h2 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 5%;
+  text-align: center;
+}
+.international .before-travel .faq-container {
+  margin: 0;
+  width: 100%;
+}
+.international .before-travel .faq-item {
+  border-bottom: 1px solid rgba(64, 85, 140, 0.55);
+  margin: 0 0 7%;
+}
+.international .before-travel .faq-header {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: rgba(50, 67, 114, 0.52);
+  cursor: pointer;
+  display: flex;
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  justify-content: space-between;
+  line-height: 1.5;
+  padding: 20px 0 14px;
+  text-align: left;
+  width: 100%;
+}
+.international .before-travel .faq-header .icon {
+  color: #40558c;
+  font-family: "MontserratMedium", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  margin-left: 14px;
+}
+.international .before-travel .faq-content {
+  color: rgba(50, 67, 114, 0.77);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 18px;
+  height: 0;
+  line-height: 1.7;
+  overflow: hidden;
+  padding: 0 8px 0 0;
+  text-align: left;
+}
+.international .before-travel .faq-content p {
+  margin: 0 0 2%;
+}
+.international .before-travel .faq-content ul {
+  margin: 0 0 3%;
+  padding-left: 5%;
+}
+.international .before-travel .faq-content a {
+  color: #40558c;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.international .before-travel .faq-item.active .faq-content {
+  padding: 12px 8px 16px 0;
+}
+.international .getting-around-vn {
+  margin: 8% auto 0;
+  max-width: 1120px;
+  width: 88%;
+}
+.international .getting-around-vn > h2 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 4%;
+  text-align: center;
+}
+.international .getting-around-top {
+  align-items: center;
+  display: grid;
+  gap: 8%;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.9fr);
+  margin: 0 auto 8%;
+  max-width: 1000px;
+}
+.international .getting-around-routes {
+  background: radial-gradient(circle, #a8875a 3.5px, transparent 4px) 0 10px/8px 8px no-repeat, radial-gradient(circle, #a8875a 3.5px, transparent 4px) 0 calc(100% - 10px)/8px 8px no-repeat;
+  position: relative;
+}
+.international .getting-around-routes::before {
+  background: rgba(168, 135, 90, 0.7);
+  content: "";
+  left: 4px;
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  width: 1px;
+}
+.international .travel-route {
+  color: rgba(50, 67, 114, 0.58);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.65;
+  padding: 0 0 0 34px;
+  position: relative;
+  text-align: left;
+}
+.international .travel-route + .travel-route {
+  margin-top: 8%;
+}
+.international .travel-route p {
+  margin: 0;
+}
+.international .getting-around-vn .event-details-btn,
+.international .information .event-details-btn {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(50, 67, 114, 0.8);
+  border-radius: 999px;
+  color: #324372;
+  cursor: pointer;
+  display: flex;
+  font-family: "SVG-gotham-book", sans-serif;
+  font-size: 15px;
+  gap: 8px;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 10px 0 0;
+  min-width: 165px;
+  padding: 5px 13px;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.international .getting-around-vn .event-details-btn:hover, .international .getting-around-vn .event-details-btn:focus-visible,
+.international .information .event-details-btn:hover,
+.international .information .event-details-btn:focus-visible {
+  background: #324372;
+  border-color: #324372;
+  color: #fff;
+}
+.international .getting-around-vn .event-details-btn span:last-child,
+.international .information .event-details-btn span:last-child {
+  font-size: 13px;
+  margin-left: 3px;
+}
+.international .getting-around-image {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+.international .coach-card {
+  align-items: flex-start;
+  background: #fdf7e0;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 38px;
+  display: flex;
+  gap: 5%;
+  margin: 0 auto 7%;
+  max-width: 1000px;
+  padding: 4% 5%;
+  text-align: left;
+}
+.international .coach-card > img {
+  flex: 0 0 auto;
+  height: auto;
+  margin-top: 1%;
+  object-fit: contain;
+  width: clamp(70px, 12%, 110px);
+}
+.international .coach-card h3 {
+  color: rgba(50, 67, 114, 0.58);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin: 0 0 1%;
+}
+.international .coach-card p {
+  color: rgba(50, 67, 114, 0.58);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.65;
+  margin: 0;
+}
+.international .travel-alternatives {
+  margin: 0 auto;
+  max-width: 1000px;
+}
+.international .alternatives-copy {
+  border-left: 1px solid rgba(168, 135, 90, 0.7);
+  color: rgba(50, 67, 114, 0.58);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 21px;
+  line-height: 1.7;
+  padding-left: 30px;
+  position: relative;
+  text-align: left;
+}
+.international .alternatives-copy::before, .international .alternatives-copy::after {
+  background: #a8875a;
+  border-radius: 50%;
+  content: "";
+  height: 7px;
+  left: -4px;
+  position: absolute;
+  width: 7px;
+}
+.international .alternatives-copy::before {
+  top: 0;
+}
+.international .alternatives-copy::after {
+  bottom: 0;
+}
+.international .alternatives-copy p {
+  margin: 0;
+}
+.international .alternatives-copy ul {
+  margin: 0;
+  padding-left: 18px;
+  text-align: left;
+}
+.international .information {
+  background: url("../../assets/images/practical_info_bg.png") no-repeat bottom left/50%, url("../../assets/images/blue_bg.png") no-repeat center/105%;
+  margin: 8% auto 0;
+  padding: 6% 0;
+  width: 100%;
+}
+.international .information > h2 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 4%;
+  text-align: center;
+}
+.international .information-cards {
+  display: grid;
+  gap: 4%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0 auto;
+  max-width: 1000px;
+}
+.international .information-card {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(127, 160, 198, 0.75);
+  border-radius: 30px;
+  color: rgba(50, 67, 114, 0.52);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 18px;
+  line-height: 1.65;
+  padding: 4% 6% 4%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.international .information-card h3 {
+  color: rgba(50, 67, 114, 0.48);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin: 0 0 2%;
+  text-align: center;
+}
+.international .information-card p {
+  margin: 0;
+}
+.international .thing-todo {
+  margin: 8% auto 0;
+  width: 100%;
+  padding: 0 5%;
+  background: url("../../assets/images/flower_label_02.png") no-repeat 100% -3%/15%;
+}
+.international .thing-todo > h2 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 2.5%;
+  text-align: center;
+}
+.international .thing-todo-tabs {
+  align-items: center;
+  display: flex;
+  gap: 6%;
+  justify-content: center;
+  margin: 0 auto 3.5%;
+}
+.international .thing-todo-tab {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #9bb5d0;
+  border-radius: 999px;
+  color: rgba(50, 67, 114, 0.55);
+  cursor: pointer;
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 17px;
+  line-height: 1.35;
+  min-width: 230px;
+  padding: 9px 24px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.international .thing-todo-tab.is-active {
+  background: #96b1cc;
+  color: rgba(255, 255, 255, 0.75);
+}
+.international .thing-todo-tab:focus-visible {
+  outline: 2px solid #40558c;
+  outline-offset: 3px;
+}
+.international .thing-todo-swiper {
+  overflow: hidden;
+  width: 100%;
+}
+.international .thing-todo-grid {
+  display: grid;
+  gap: 3%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 2% 0 10%;
+}
+.international .thing-card {
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid #9bb5d0;
+  border-radius: 17px;
+  color: #40558c;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.international .thing-card > img {
+  aspect-ratio: 1.3;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  border-top-left-radius: 17px;
+  border-top-right-radius: 17px;
+}
+.international .thing-card-copy {
+  padding: 4.5% 6% 6%;
+}
+.international .thing-card-copy h3 {
+  color: #324372;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 1%;
+  text-align: left;
+}
+.international .thing-card-copy p {
+  color: #324372;
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  margin: 5% 0 5%;
+  text-align: left;
+}
+.international .thing-card-copy .thing-card-meta {
+  margin-top: 0;
+  font-family: "MontserratMedium", sans-serif;
+}
+@media (max-width: 1282px) {
+  .international .international-hero h2 {
+    font-size: 7.8003120125vw;
+  }
+  .international .international-intro {
+    font-size: 1.6380655226vw;
+    max-width: 78.0031201248vw;
+  }
+  .international .arrival-map {
+    max-width: 78.0031201248vw;
+  }
+  .international .arrival-section {
+    max-width: 81.903276131vw;
+  }
+  .international .arrival-heading h3 {
+    font-size: 2.496099844vw;
+  }
+  .international .arrival-summary {
+    font-size: 1.6380655226vw;
+  }
+  .international .arrival-info-card {
+    max-width: 81.903276131vw;
+    border-radius: 2.9641185647vw;
+  }
+  .international .arrival-info-card ul {
+    font-size: 1.6380655226vw;
+  }
+  .international .arrival-note {
+    font-size: 1.6380655226vw;
+  }
+  .international .before-travel {
+    gap: 5.4602184087vw;
+    max-width: 87.3634945398vw;
+  }
+  .international .before-travel-image {
+    border-radius: 17.1606864275vw 17.1606864275vw 0 0;
+  }
+  .international .before-travel .faq-box > h2 {
+    font-size: 2.496099844vw;
+  }
+  .international .before-travel .faq-header {
+    font-size: 1.6380655226vw;
+  }
+  .international .before-travel .faq-content {
+    font-size: 1.4040561622vw;
+  }
+  .international .getting-around-vn > h2 {
+    font-size: 2.496099844vw;
+  }
+  .international .travel-route,
+  .international .coach-card h3,
+  .international .coach-card p,
+  .international .alternatives-copy {
+    font-size: 1.6380655226vw;
+  }
+  .international .getting-around-vn .event-details-btn,
+  .international .information .event-details-btn {
+    font-size: 1.1700468019vw;
+  }
+  .international .information > h2 {
+    font-size: 2.496099844vw;
+  }
+  .international .information-card,
+  .international .information-card h3 {
+    font-size: 1.4040561622vw;
+  }
+  .international .information-card {
+    border-radius: 2.3400936037vw;
+  }
+  .international .thing-todo > h2 {
+    font-size: 2.496099844vw;
+  }
+  .international .thing-todo-tab {
+    font-size: 1.3260530421vw;
+    min-width: 17.9407176287vw;
+  }
+  .international .thing-card-copy h3 {
+    font-size: 1.4040561622vw;
+  }
+  .international .thing-card-copy p {
+    font-size: 1.1700468019vw;
+  }
+}
+@media (max-width: 600px) {
+  .international .international-hero h2 {
+    font-size: 6.6666666667vw;
+  }
+  .international .international-intro {
+    font-size: 2.3333333333vw;
+    max-width: 83.3333333333vw;
+  }
+  .international .arrival-map {
+    max-width: 83.3333333333vw;
+  }
+  .international .arrival-section {
+    max-width: 91.6666666667vw;
+  }
+  .international .arrival-heading h3 {
+    font-size: 3vw;
+  }
+  .international .arrival-summary {
+    font-size: 2.3333333333vw;
+  }
+  .international .arrival-info-card {
+    max-width: 83.3333333333vw;
+    border-radius: 3vw;
+  }
+  .international .arrival-info-card ul {
+    font-size: 2.3333333333vw;
+  }
+  .international .arrival-note {
+    font-size: 2.3333333333vw;
+  }
+  .international .before-travel {
+    gap: 28px;
+    grid-template-columns: 1fr;
+    margin-top: 12%;
+    max-width: 86.6666666667vw;
+    width: 88%;
+  }
+  .international .before-travel-image {
+    aspect-ratio: 1/1.05;
+    border-radius: 150px 150px 0 0;
+    margin: 0 auto;
+    max-width: 280px;
+    width: 70%;
+  }
+  .international .before-travel .faq-box > h2 {
+    font-size: 3.8333333333vw;
+    margin-bottom: 4%;
+  }
+  .international .before-travel .faq-header {
+    font-size: 2.3333333333vw;
+    padding: 16px 0 12px;
+  }
+  .international .before-travel .faq-header .icon {
+    font-size: 24px;
+  }
+  .international .before-travel .faq-content {
+    font-size: 2.1666666667vw;
+  }
+  .international .getting-around-vn {
+    margin-top: 14%;
+    max-width: 520px;
+    width: 88%;
+  }
+  .international .getting-around-vn > h2 {
+    font-size: 3.6666666667vw;
+    margin-bottom: 8%;
+  }
+  .international .getting-around-top {
+    gap: 8%;
+    grid-template-columns: minmax(0, 1fr) minmax(105px, 0.8fr);
+    margin-bottom: 10%;
+  }
+  .international .travel-route {
+    font-size: 2vw;
+    padding-left: 20px;
+  }
+  .international .travel-route + .travel-route {
+    margin-top: 14%;
+  }
+  .international .getting-around-routes::before {
+    left: 3px;
+  }
+  .international .getting-around-routes {
+    background: radial-gradient(circle, #a8875a 2.5px, transparent 3px) 0 10px/6px 6px no-repeat, radial-gradient(circle, #a8875a 2.5px, transparent 3px) 0 calc(100% - 10px)/6px 6px no-repeat;
+  }
+  .international .getting-around-vn .event-details-btn,
+  .international .event-details-btn {
+    font-size: 2vw;
+    margin-top: 6px;
+    min-width: 0;
+    padding: 4px 12px;
+  }
+  .international .coach-card {
+    align-items: center;
+    border-radius: 22px;
+    gap: 5%;
+    margin-bottom: 10%;
+    padding: 6%;
+  }
+  .international .coach-card > img {
+    width: 20%;
+  }
+  .international .coach-card h3,
+  .international .coach-card p {
+    font-size: 2.3333333333vw;
+  }
+  .international .alternatives-copy {
+    font-size: 2vw;
+    padding-left: 20px;
+  }
+  .international .alternatives-copy ul {
+    padding-left: 14px;
+  }
+  .international .getting-around-vn .event-details-btn,
+  .international .information .event-details-btn {
+    font-size: 2.3333333333vw;
+  }
+  .international .information {
+    margin-top: 14%;
+  }
+  .international .information > h2 {
+    font-size: 3.6666666667vw;
+    margin-bottom: 7%;
+  }
+  .international .information-cards {
+    gap: 16px;
+    grid-template-columns: 1fr;
+    max-width: 91.6666666667vw;
+  }
+  .international .information-card {
+    border-radius: 18px;
+    font-size: 2.3333333333vw;
+    min-height: 0;
+    padding: 5% 6%;
+  }
+  .international .information-card h3 {
+    font-size: 2.6666666667vw;
+  }
+  .international .thing-todo {
+    margin-top: 14%;
+    max-width: 520px;
+    background: url("../../assets/images/flower_label_02.png") no-repeat 96% 0%/24%;
+  }
+  .international .thing-todo > h2 {
+    font-size: 3.6666666667vw;
+    margin-bottom: 6%;
+  }
+  .international .thing-todo-tabs {
+    gap: 4%;
+    margin-bottom: 6%;
+  }
+  .international .thing-todo-tab {
+    font-size: 1.6666666667vw;
+    min-width: 0;
+    padding: 7px 12px;
+    width: 44%;
+  }
+  .international .thing-todo-grid {
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+  .international .thing-card {
+    border-radius: 14px;
+  }
+  .international .thing-card > img {
+    aspect-ratio: 1.5;
+  }
+  .international .thing-card-copy {
+    padding: 12px 14px 16px;
+  }
+  .international .thing-card-copy h3 {
+    font-size: 2.6666666667vw;
+  }
+  .international .thing-card-copy p {
+    font-size: 2.3333333333vw;
+  }
+}
+
 .rsvp {
   width: 100%;
 }
@@ -2220,6 +2987,130 @@ nav .sidebar a {
     width: 28.3333333333vw;
     font-size: 2.5vw;
     border-radius: 1.3333333333vw;
+  }
+}
+
+.faqs {
+  width: 100%;
+}
+.faqs .content {
+  background: url("../../assets/images/base_bg.png") repeat center/105%;
+  padding: 5.5% 0 9%;
+  width: 100%;
+}
+.faqs .faq-box {
+  color: #324372;
+  margin: 0 auto;
+  max-width: 1060px;
+  width: 81%;
+}
+.faqs .faq-box > h2 {
+  color: #40558c;
+  font-family: "PinyonScript", sans-serif;
+  font-size: 72px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 4.5%;
+  text-align: center;
+}
+.faqs .faq-container {
+  width: 100%;
+}
+.faqs .faq-item {
+  border-bottom: 1px solid rgba(64, 85, 140, 0.72);
+  margin: 0 0 1.7%;
+}
+.faqs .faq-header {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: rgba(50, 67, 114, 0.64);
+  cursor: pointer;
+  display: flex;
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 18px;
+  justify-content: space-between;
+  line-height: 1.45;
+  padding: 13px 0 7px;
+  text-align: left;
+  width: 100%;
+}
+.faqs .faq-header .icon {
+  color: #40558c;
+  font-family: "MontserratMedium", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  margin-left: 18px;
+}
+.faqs .faq-content {
+  color: rgba(50, 67, 114, 0.72);
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 16px;
+  height: 0;
+  line-height: 1.35;
+  overflow: hidden;
+  padding: 0 0 0;
+  text-align: left;
+}
+.faqs .faq-content p {
+  margin: 0 0 1.5%;
+}
+.faqs .faq-content ul {
+  margin: 0;
+  padding-left: 22px;
+}
+.faqs .faq-content li + li {
+  margin-top: 1.2%;
+}
+.faqs .faq-content .typeC {
+  max-width: 800px;
+}
+.faqs .faq-item.active .faq-content {
+  padding-bottom: 14px;
+}
+@media (max-width: 900px) {
+  .faqs .faq-box {
+    width: 82%;
+  }
+  .faqs .faq-box > h2 {
+    font-size: 8vw;
+  }
+  .faqs .faq-header {
+    font-size: 2vw;
+  }
+  .faqs .faq-content {
+    font-size: 1.7777777778vw;
+  }
+}
+@media (max-width: 600px) {
+  .faqs .content {
+    padding: 10% 0 14%;
+  }
+  .faqs .faq-box {
+    width: 86%;
+  }
+  .faqs .faq-box > h2 {
+    font-size: 8.3333333333vw;
+    margin-bottom: 7%;
+  }
+  .faqs .faq-item {
+    margin-bottom: 3%;
+  }
+  .faqs .faq-header {
+    font-size: 2.3333333333vw;
+    padding: 12px 0 8px;
+  }
+  .faqs .faq-header .icon {
+    font-size: 18px;
+    margin-left: 10px;
+  }
+  .faqs .faq-content {
+    font-size: 2vw;
+    line-height: 1.5;
+  }
+  .faqs .faq-content ul {
+    padding-left: 18px;
   }
 }
 

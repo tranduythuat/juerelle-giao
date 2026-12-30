@@ -27,6 +27,11 @@ window.translations = {
     "invite.celebration.title": "THE CELEBRATION",
     "invite.celebration.time": "04:30 PM – LATE",
     "invite.celebration.date": "SATURDAY, 27 MARCH",
+
+    "invite.back.title": "DEPARTURE TO SAIGON",
+    "invite.back.time": "CHECK-OUT: 12:00 PM",
+    "invite.back.date": "COMPLIMENTARY COACH DEPARTURE: 01:00 PM",
+
     "weddingDay.title": "The Wedding Day",
     "weddingDay.date": "Saturday, 27th March 2027",
     "weddingDay.gettingReady.title": "GETTING READY TOGETHER",
@@ -78,6 +83,40 @@ window.translations = {
     "dinnerMenu.dessert.chocolate": "Chocolate",
     "dinnerMenu.dessert.mango": "Mango",
     "dinnerMenu.dessert.strawberry": "Strawberry mascarpone",
+    "international.title": "For International Guests",
+    "international.intro": "Our wedding planner has thoughtfully put together this travel guide for our friends and family travelling from abroad. We hope it helps you plan your trip and have a great time in Vietnam!",
+    "international.arrival.title": "01. ARRIVING IN VIETNAM",
+    "international.arrival.summary": "Most international guests will arrive at Tan Son Nhat International Airport (SGN), the main airport serving Ho Chi Minh City.",
+    "international.arrival.airportLabel": "Airport:",
+    "international.arrival.airport": "Tan Son Nhat (SGN)",
+    "international.arrival.locationLabel": "Location:",
+    "international.arrival.distance": "7–8 km from District 1 (City Centre)",
+    "international.arrival.drive": "25–45 mins by car",
+    "international.arrival.noteLabel": "Arrival Note:",
+    "international.arrival.note": "Immigration queues can sometimes be long. You may have to wait a while after landing before collecting your luggage and leaving the airport.",
+    "international.beforeTravel.title": "02. BEFORE YOUR TRAVEL",
+    "international.beforeTravel.visa.title": "VISA REQUIREMENTS",
+    "international.beforeTravel.visa.body": `<p><strong>1. Visa-Free Entry</strong></p>
+      <p>Vietnam currently offers visa exemptions to citizens of several countries, with permitted stays varying depending on nationality. Please check the latest entry requirements before travelling to Vietnam.</p>
+      <ul>
+        <li><strong>Up to 45 days:</strong> Citizens of the United Kingdom, Germany, France, Italy, Spain, Japan, South Korea and several other eligible countries.</li>
+        <li><strong>Up to 30 days:</strong> Citizens of Singapore, Thailand, Malaysia, Cambodia and Laos, among others.</li>
+        <li><strong>Other exemptions:</strong> Certain nationalities may qualify for shorter or longer visa-free stays under bilateral agreements.</li>
+      </ul>
+      <p>Please note that visa-free eligibility and permitted stay periods vary by nationality. If you plan to stay longer than your permitted visa-free period, you will need to arrange an appropriate visa in advance.</p>
+      <p><strong>2. For Travellers Requiring a Visa: Vietnam e-Visa (Up to 90 Days)</strong></p>
+      <p>If you require a visa, you can apply for a Vietnam e-Visa online through Vietnam's official e-Visa portal at <a href="https://evisa.gov.vn/" target="_blank" rel="noopener noreferrer"><strong>evisa.gov.vn</strong></a>.</p>
+      <p>The e-visa is available for stays of up to 90 days, with either single or multiple entry options. The application fee is approximately $25 USD for single entry or $50 USD for multiple entry.</p>
+      <p>We recommend applying at least 2–3 weeks before your departure to allow sufficient time for processing and avoid any last-minute issues.</p>`,
+    "international.beforeTravel.pai.title": "PRE-ARRIVAL INFORMATION DECLARATION",
+    "international.beforeTravel.pai.body": `<p>International visitors arriving in Vietnam must complete the online Pre-arrival Information (PAI) declaration before their journey.</p>
+      <p>You can complete the declaration through the official Immigration website:</p>
+      <p><a href="https://prearrival.immigration.gov.vn" target="_blank" rel="noopener noreferrer">https://prearrival.immigration.gov.vn</a></p>
+      <p>Once submitted, the system will generate a QR code. We recommend saving this QR code on your phone or printing a copy to present during immigration procedures, if requested.</p>`,
+    "international.beforeTravel.insurance.title": "TRAVEL INSURANCE",
+    "international.beforeTravel.insurance.body": `<p>Travel insurance is recommended for all international visitors to Vietnam. It can help cover unexpected medical expenses, travel disruptions, lost belongings and other emergencies.</p>`,
+    "international.beforeTravel.bank.title": "NOTIFY YOUR BANK",
+    "international.beforeTravel.bank.body": `<p>We recommend informing your bank that you'll be travelling to Vietnam to avoid overseas transactions being flagged as suspicious, which could result in your card being temporarily blocked.</p>`,
     "weddingDay.textBottom": `We've worked with Villa Aria to put together a menu for the evening that we hope you'll enjoy. <br>
           Please make your selections for the Starter and Second Main in the RSVP section so the resort can prepare
           accordingly.`,
@@ -171,6 +210,32 @@ window.translations = {
         also come in handy for the evening.
       </p>
     `,
+
+    "faqs.title": "FAQs",
+    "faqs.gettingAround.question": "How do I get around in Vietnam?",
+    "faqs.gettingAround.answer": `<p><a href="https://www.grab.com/vn/" target="_blank" rel="noopener noreferrer">Grab</a> is the easiest way to get around. The app offers both car and motorbike options. GrabCar is a convenient choice if you're travelling with luggage or prefer a more comfortable ride. GrabBike is cheaper and can be quicker through traffic, but is best suited to those who feel comfortable riding as a passenger on a motorbike.</p>`,
+    "faqs.mobileInternet.question": "Mobile & Internet",
+    "faqs.mobileInternet.answer": `<p>We recommend either getting an eSIM before you travel or purchasing a local SIM card at the airport. Mobile data is generally affordable in Vietnam, and most hotels, restaurants and cafés offer free Wi-Fi. Make sure your phone is compatible with eSIM if you choose this option.</p>`,
+    "faqs.water.question": "Is tap water safe to drink?",
+    "faqs.water.answer": `<p>No. We recommend sticking to bottled or filtered water throughout your stay in Vietnam. Bottled water is widely available at hotels, restaurants and convenience stores.</p>`,
+    "faqs.currency.question": "What currency is used in Vietnam? Can I pay by card?",
+    "faqs.currency.answer": `<p>Vietnam's official currency is the Vietnamese Dong (VND). Cash is useful for small purchases, local shops and markets, while most hotels, larger restaurants and established businesses accept international credit and debit cards such as Visa and Mastercard. We recommend carrying a little cash with you for convenience.</p>`,
+    "faqs.coach.question": "Can I travel to Phan Thiet with the couple?",
+    "faqs.coach.answer": `<p>Absolutely! We've arranged a shared coach transfer from Ho Chi Minh City to Villa Aria for guests who would like to travel together. This is completely optional, and you're also welcome to make your own travel arrangements.</p>`,
+    "faqs.extendStay.question": "Can I extend my stay in Villa Aria?",
+    // "faqs.extendStay.answer": `<p>If you'd like to stay for additional nights, check in earlier or check out later, please contact Villa Aria directly. Any extension is subject to the resort's availability and rates.</p>`,
+    "faqs.packing.question": "What to Pack",
+    "faqs.packing.answer": `<ul>
+      <li>Light, breathable clothing — March in Phan Thiet is generally sunny and warm, with daytime temperatures around 30–32°C. Pack lightweight outfits and a light jacket or cardigan for cooler, breezy evenings.</li>
+      <li>Something nice for the wedding — Get ready to dress up and celebrate with us! Please refer to the Dress Code section for more details.</li>
+      <li>Sunscreen, sunglasses and a hat — The sun can be quite strong in March, so bring some sun protection, especially if you plan to spend time outdoors.</li>
+      <li>Swimwear — Enjoy Villa Aria's ocean-view swimming pool or relax by the beach.</li>
+      <li>Insect repellent — This can come in handy outdoors or in the garden during the evening.</li>
+      <li>Power adapter — Vietnam uses 220V electricity, with Type A and Type C plugs commonly found. If you're travelling from overseas, we recommend bringing a universal adapter. <a href="https://daytripsvietnam.com/guides/vietnam-plugs-and-power/?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">For more information</a>
+        <img src="assets/images/typeC.png" alt="" class="typeC">
+      </li>
+      <li>Some cash (VND) — Handy for local shops, markets and small purchases during your stay.</li>
+    </ul>`,
 
     "rsvp.title": "Attendance Confirmation",
     "rsvp.intro": "If you're attending our wedding weekend with additional guests, please make sure each guest completes a separate RSVP form so we can keep track of everyone's attendance and preferences.",
@@ -268,6 +333,11 @@ window.translations = {
     "invite.celebration.title": "NGÀY TRỌNG ĐẠI",
     "invite.celebration.time": "04:30 PM – KHUYA",
     "invite.celebration.date": "THỨ 7, NGÀY 27 THÁNG 3",
+
+    "invite.back.title": "DI CHUYỂN VỀ SÀI GÒN",
+    "invite.back.time": "CHECK-OUT: 12:00 PM",
+    "invite.back.date": "Xe đưa đón có mặt: 1:00 PM",
+
     "weddingDay.title": "The Wedding Day",
     "weddingDay.date": "Thứ Bảy, ngày 27 tháng 3 năm 2027",
     "weddingDay.gettingReady.title": "CÙNG NHAU CHUẨN BỊ",
@@ -319,6 +389,40 @@ window.translations = {
     "dinnerMenu.dessert.chocolate": "Chocolate",
     "dinnerMenu.dessert.mango": "Xoài",
     "dinnerMenu.dessert.strawberry": "Dâu tây mascarpone",
+    "international.title": "Dành cho khách quốc tế",
+    "international.intro": "Wedding Planner đã chuẩn bị cẩm nang du lịch này dành riêng cho bạn bè và người thân từ nước ngoài. Hy vọng cẩm nang sẽ giúp bạn lên kế hoạch cho chuyến đi và có những trải nghiệm tuyệt vời tại Việt Nam!",
+    "international.arrival.title": "01. ĐẾN VIỆT NAM",
+    "international.arrival.summary": "Phần lớn khách quốc tế sẽ đến Sân bay Quốc tế Tân Sơn Nhất (SGN), sân bay chính phục vụ TP. Hồ Chí Minh.",
+    "international.arrival.airportLabel": "Sân bay:",
+    "international.arrival.airport": "Tân Sơn Nhất (SGN)",
+    "international.arrival.locationLabel": "Vị trí:",
+    "international.arrival.distance": "Cách Quận 1 (trung tâm thành phố) 7–8 km",
+    "international.arrival.drive": "Khoảng 25–45 phút đi xe",
+    "international.arrival.noteLabel": "Lưu ý khi đến:",
+    "international.arrival.note": "Khu vực nhập cảnh đôi khi có thể đông và phải xếp hàng lâu. Sau khi hạ cánh, bạn có thể cần chờ một lúc trước khi lấy hành lý và rời sân bay.",
+    "international.beforeTravel.title": "02. TRƯỚC CHUYẾN ĐI",
+    "international.beforeTravel.visa.title": "YÊU CẦU THỊ THỰC",
+    "international.beforeTravel.visa.body": `<p><strong>1. Nhập cảnh miễn thị thực</strong></p>
+      <p>Việt Nam hiện miễn thị thực cho công dân một số quốc gia; thời gian lưu trú được phép tùy theo quốc tịch. Vui lòng kiểm tra các yêu cầu nhập cảnh mới nhất trước khi đến Việt Nam.</p>
+      <ul>
+        <li><strong>Tối đa 45 ngày:</strong> Công dân Vương quốc Anh, Đức, Pháp, Ý, Tây Ban Nha, Nhật Bản, Hàn Quốc và một số quốc gia đủ điều kiện khác.</li>
+        <li><strong>Tối đa 30 ngày:</strong> Công dân Singapore, Thái Lan, Malaysia, Campuchia và Lào, cùng một số quốc gia khác.</li>
+        <li><strong>Các diện miễn thị thực khác:</strong> Theo các thỏa thuận song phương, một số quốc tịch có thể được miễn thị thực với thời gian ngắn hơn hoặc dài hơn.</li>
+      </ul>
+      <p>Điều kiện miễn thị thực và thời gian lưu trú được phép tùy theo quốc tịch. Nếu dự định ở lại lâu hơn thời gian miễn thị thực, bạn cần xin loại thị thực phù hợp trước chuyến đi.</p>
+      <p><strong>2. Khách cần thị thực: Thị thực điện tử Việt Nam (tối đa 90 ngày)</strong></p>
+      <p>Nếu cần thị thực, bạn có thể nộp hồ sơ xin thị thực điện tử Việt Nam trực tuyến qua cổng thông tin chính thức tại <a href="https://evisa.gov.vn/" target="_blank" rel="noopener noreferrer"><strong>evisa.gov.vn</strong></a>.</p>
+      <p>Thị thực điện tử cho phép lưu trú tối đa 90 ngày, với lựa chọn nhập cảnh một lần hoặc nhiều lần. Lệ phí hồ sơ khoảng 25 USD cho loại nhập cảnh một lần hoặc 50 USD cho loại nhập cảnh nhiều lần.</p>
+      <p>Chúng tôi khuyên bạn nên nộp hồ sơ ít nhất 2–3 tuần trước ngày khởi hành để có đủ thời gian xử lý và tránh vấn đề phát sinh vào phút chót.</p>`,
+    "international.beforeTravel.pai.title": "KHAI BÁO THÔNG TIN TRƯỚC KHI ĐẾN",
+    "international.beforeTravel.pai.body": `<p>Khách quốc tế đến Việt Nam cần hoàn tất khai báo thông tin trước khi đến (PAI) trực tuyến trước chuyến đi.</p>
+      <p>Bạn có thể thực hiện khai báo trên trang web chính thức của Cục Quản lý xuất nhập cảnh:</p>
+      <p><a href="https://prearrival.immigration.gov.vn" target="_blank" rel="noopener noreferrer">https://prearrival.immigration.gov.vn</a></p>
+      <p>Sau khi gửi khai báo, hệ thống sẽ tạo mã QR. Bạn nên lưu mã QR trên điện thoại hoặc in ra để xuất trình khi làm thủ tục nhập cảnh nếu được yêu cầu.</p>`,
+    "international.beforeTravel.insurance.title": "BẢO HIỂM DU LỊCH",
+    "international.beforeTravel.insurance.body": `<p>Bảo hiểm du lịch được khuyến nghị cho tất cả khách quốc tế đến Việt Nam. Bảo hiểm có thể hỗ trợ chi trả các chi phí y tế phát sinh, gián đoạn chuyến đi, thất lạc hành lý và những tình huống khẩn cấp khác.</p>`,
+    "international.beforeTravel.bank.title": "THÔNG BÁO CHO NGÂN HÀNG",
+    "international.beforeTravel.bank.body": `<p>Chúng tôi khuyên bạn nên thông báo với ngân hàng về chuyến đi Việt Nam để các giao dịch ở nước ngoài không bị đánh dấu là đáng ngờ, khiến thẻ của bạn có thể tạm thời bị khóa.</p>`,
     "weddingDay.textBottom": `Chúng tôi đã cùng Villa Aria chuẩn bị thực đơn riêng cho buổi tối và hy vọng bạn sẽ yêu thích những món ăn được lựa chọn. <br>
           Để resort có thể chuẩn bị chu đáo, bạn vui lòng chọn món khai vị (Starter) và món chính thứ hai (Second Main) trong mục RSVP nhé!`,
 
@@ -392,6 +496,30 @@ window.translations = {
       </p>
       <p>Hãy ưu tiên trang phục từ chất liệu mỏng nhẹ, thoáng mát, kết hợp kính râm, kem chống nắng và một chiếc áo khoác nhẹ cho buổi tối.</p>
     `,
+
+    "faqs.title": "Câu hỏi thường gặp",
+    "faqs.gettingAround.question": "Tôi có thể di chuyển ở Việt Nam bằng cách nào?",
+    "faqs.gettingAround.answer": `<p>Grab là cách thuận tiện nhất để di chuyển. Ứng dụng có cả dịch vụ ô tô và xe máy. GrabCar phù hợp nếu bạn mang theo hành lý hoặc muốn có chuyến đi thoải mái hơn. GrabBike có giá rẻ hơn và đôi khi di chuyển nhanh hơn khi đường đông, nhưng phù hợp nhất với những ai cảm thấy thoải mái khi ngồi sau xe máy.</p>`,
+    "faqs.mobileInternet.question": "Điện thoại và Internet",
+    "faqs.mobileInternet.answer": `<p>Chúng tôi khuyên bạn nên mua eSIM trước chuyến đi hoặc mua SIM địa phương tại sân bay. Cước dữ liệu di động ở Việt Nam nhìn chung khá hợp lý, và hầu hết khách sạn, nhà hàng, quán cà phê đều có Wi-Fi miễn phí. Nếu chọn eSIM, hãy kiểm tra điện thoại của bạn có hỗ trợ eSIM.</p>`,
+    "faqs.water.question": "Nước máy có uống được không?",
+    "faqs.water.answer": `<p>Không. Trong suốt thời gian ở Việt Nam, bạn nên uống nước đóng chai hoặc nước đã lọc. Nước đóng chai được bán phổ biến tại khách sạn, nhà hàng và cửa hàng tiện lợi.</p>`,
+    "faqs.currency.question": "Việt Nam sử dụng tiền tệ nào? Tôi có thể thanh toán bằng thẻ không?",
+    "faqs.currency.answer": `<p>Đơn vị tiền tệ chính thức của Việt Nam là đồng Việt Nam (VND). Tiền mặt hữu ích khi mua sắm nhỏ, tại cửa hàng địa phương và chợ. Hầu hết khách sạn, nhà hàng lớn và cơ sở kinh doanh phổ biến chấp nhận thẻ tín dụng, thẻ ghi nợ quốc tế như Visa và Mastercard. Bạn nên mang theo một ít tiền mặt để tiện chi tiêu.</p>`,
+    "faqs.coach.question": "Tôi có thể đi Phan Thiết cùng cô dâu chú rể không?",
+    "faqs.coach.answer": `<p>Tất nhiên! Chúng tôi đã sắp xếp xe đưa đón chung từ TP. Hồ Chí Minh đến Villa Aria dành cho khách muốn đi cùng nhau. Việc tham gia hoàn toàn tùy chọn; bạn cũng có thể tự sắp xếp phương tiện di chuyển.</p>`,
+    "faqs.extendStay.question": "Tôi có thể kéo dài thời gian lưu trú tại Villa Aria không?",
+    "faqs.extendStay.answer": `<p>Nếu bạn muốn đặt thêm đêm, nhận phòng sớm hơn hoặc trả phòng muộn hơn, vui lòng liên hệ trực tiếp với Villa Aria. Việc gia hạn tùy thuộc vào tình trạng phòng trống và mức giá của khu nghỉ dưỡng.</p>`,
+    "faqs.packing.question": "Nên mang theo những gì?",
+    "faqs.packing.answer": `<ul>
+      <li>Trang phục nhẹ và thoáng mát — Tháng 3 ở Phan Thiết thường có nắng và thời tiết ấm, nhiệt độ ban ngày khoảng 30–32°C. Bạn nên mang quần áo nhẹ cùng áo khoác mỏng hoặc cardigan cho buổi tối mát và có gió.</li>
+      <li>Trang phục đẹp dự tiệc cưới — Hãy chuẩn bị diện đồ thật đẹp để cùng chúng tôi chúc mừng ngày vui! Xem thêm hướng dẫn trong mục Dress Code.</li>
+      <li>Kem chống nắng, kính râm và mũ — Nắng tháng 3 có thể khá gắt, vì vậy hãy chuẩn bị đồ chống nắng, đặc biệt nếu bạn dự định tham gia các hoạt động ngoài trời.</li>
+      <li>Đồ bơi — Đừng quên đồ bơi để tận hưởng hồ bơi hướng biển của Villa Aria hoặc thư giãn bên bãi biển.</li>
+      <li>Thuốc chống côn trùng — Sẽ hữu ích khi bạn ở ngoài trời hoặc trong vườn vào buổi tối.</li>
+      <li>Bộ chuyển đổi ổ cắm — Việt Nam sử dụng điện 220V, phổ biến với ổ cắm loại A và C. Nếu đi từ nước ngoài, bạn nên mang theo bộ chuyển đổi đa năng.</li>
+      <li>Một ít tiền mặt (VND) — Tiện dùng tại cửa hàng địa phương, chợ và khi mua sắm những món nhỏ trong chuyến đi.</li>
+    </ul>`,
 
     "rsvp.title": `Xác nhận tham dự`,
     "rsvp.intro": "Nếu bạn tham dự cùng người thân hoặc bạn bè, vui lòng đảm bảo mỗi khách mời đi cùng đều hoàn thành một biểu mẫu RSVP riêng. Điều này sẽ giúp ghi nhận chính xác thông tin tham dự cũng như các nhu cầu riêng của từng người.",

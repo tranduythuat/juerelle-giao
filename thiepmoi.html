@@ -195,6 +195,15 @@
               data-i18n="invite.action.details">View Details</span><span aria-hidden="true"><img
                 src="assets/images/icons/arrow.png" alt=""></span></button>
         </div>
+
+        <div class="celebration-card second" style="margin-top: 5%;">
+          <h3 data-i18n="invite.back.title">DEPARTURE TO SAIGON</h3>
+          <p><span data-i18n="invite.back.time">CHECK-OUT: 12:00 PM</span> <span>|</span> <span
+              data-i18n="invite.back.date">COMPLIMENTARY COACH DEPARTURE: 01:00 PM</span></p>
+          <button class="event-details-btn" type="button" data-event-detail="back"><span
+              data-i18n="invite.action.details">View Details</span><span aria-hidden="true"><img
+                src="assets/images/icons/arrow.png" alt=""></span></button>
+        </div>
         <!-- <p class="celebration-location">VILLA ARIA MUINE</p>
         <a class="maps-link" href="https://maps.app.goo.gl/wh5gT21ujKdvWDgZA" target="_blank"
           rel="noopener noreferrer">MAPS</a> -->
@@ -314,6 +323,32 @@
           </p>
 
           <p>Bạn có thể tham khảo thêm Lookbook trong mục Wedding Day để tìm cảm hứng cho trang phục của mình nhé!</p>
+        </template>
+
+        <template data-invite-detail="back" data-language="en" data-title="DEPARTURE TO SAIGON">
+          <p>Holidays have to end?!</p>
+          <p>We'll be providing a complimentary coach transfer from the resort to Ho Chi Minh City, departing at 1:00
+            PM.
+          </p>
+          <p>For those making their own way back, please ensure you've checked out by <span class="bold">12:00
+              PM</span>.</p>
+          <p>
+            For those who'd like to extend their seaside stay, please refer to the RSVP section for the resort's contact
+            details to
+            arrange additional nights.
+          </p>
+        </template>
+
+        <template data-invite-detail="back" data-language="vi" data-title="DI CHUYỂN VỀ SÀI GÒN">
+          <p>Kỳ nghỉ rồi cũng đến lúc khép lại!</p>
+          <p>Chúng tôi sẽ bố trí xe đưa đón miễn phí từ resort về TP. Hồ Chí Minh, khởi hành lúc 13:00.
+          </p>
+          <p>Đối với những khách tự di chuyển về, vui lòng hoàn tất thủ tục trả phòng trước <span class="bold">12:00
+              trưa</span>.</p>
+          <p>
+            Nếu bạn muốn kéo dài thêm kỳ nghỉ bên bờ biển, hãy tham khảo mục RSVP để tìm thông tin liên hệ của resort và
+            đặt thêm đêm lưu trú nhé!
+          </p>
         </template>
       </div>
     </section>
@@ -726,6 +761,440 @@
       </div>
     </section>
 
+    <section class="international" id="internationalGuests">
+      <div class="content">
+        <header class="international-hero">
+          <h2 data-i18n="international.title">For International Guests</h2>
+        </header>
+
+        <p class="international-intro" data-i18n="international.intro">Our wedding planner has thoughtfully put together
+          this travel guide for our friends and family travelling from abroad. We hope it helps you plan your trip and
+          have a great time in Vietnam!</p>
+
+        <figure class="arrival-map">
+          <img src="assets/images/arrived_vietnam.png"
+            alt="Illustrated travel route from Ho Chi Minh City to Mui Ne, Phan Thiet">
+        </figure>
+
+        <div class="international-divider" aria-hidden="true"></div>
+
+        <div class="arrival-section">
+          <div class="arrival-heading">
+            <img src="assets/images/icons/plane.png" alt="">
+            <h3 data-i18n="international.arrival.title">01. ARRIVING IN VIETNAM</h3>
+          </div>
+          <p class="arrival-summary" data-i18n="international.arrival.summary">Most international guests will arrive at
+            Tan Son Nhat International Airport (SGN), the main airport serving Ho Chi Minh City.</p>
+
+          <div class="arrival-info-card">
+            <ul class="arrival-airport-info">
+              <li><span data-i18n="international.arrival.airportLabel">Airport:</span> <span
+                  data-i18n="international.arrival.airport">Tan Son Nhat (SGN)</span></li>
+              <li><span data-i18n="international.arrival.locationLabel">Location:</span>
+                <ul>
+                  <li data-i18n="international.arrival.distance">7–8 km from District 1 (City Centre)</li>
+                  <li data-i18n="international.arrival.drive">25–45 mins by car</li>
+                </ul>
+              </li>
+            </ul>
+
+            <ul class="arrival-note">
+              <li><span data-i18n="international.arrivalNote.airportLabel">Arrival Note:</span> <span
+                  data-i18n="international.arrivalNote.airport">Immigration queues can sometimes be long. You may have
+                  to wait a while after landing before collecting your luggage and leaving the airport.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="before-travel">
+          <img class="before-travel-image" src="assets/images/before_travel_image.png"
+            alt="Travel documents and trip planning essentials">
+          <div class="faq-box">
+            <h2 data-i18n="international.beforeTravel.title">02. BEFORE YOUR TRAVEL</h2>
+            <div class="faq-container">
+              <div class="faq-item">
+                <button class="faq-header" type="button">
+                  <span data-i18n="international.beforeTravel.visa.title">VISA REQUIREMENTS</span>
+                  <span class="icon">+</span>
+                </button>
+                <div class="faq-content" data-i18n="international.beforeTravel.visa.body"></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-header" type="button">
+                  <span data-i18n="international.beforeTravel.pai.title">PRE-ARRIVAL INFORMATION DECLARATION</span>
+                  <span class="icon">+</span>
+                </button>
+                <div class="faq-content" data-i18n="international.beforeTravel.pai.body"></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-header" type="button">
+                  <span data-i18n="international.beforeTravel.insurance.title">TRAVEL INSURANCE</span>
+                  <span class="icon">+</span>
+                </button>
+                <div class="faq-content" data-i18n="international.beforeTravel.insurance.body"></div>
+              </div>
+              <div class="faq-item">
+                <button class="faq-header" type="button">
+                  <span data-i18n="international.beforeTravel.bank.title">NOTIFY YOUR BANK</span>
+                  <span class="icon">+</span>
+                </button>
+                <div class="faq-content" data-i18n="international.beforeTravel.bank.body"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="getting-around-vn">
+          <h2>03. GETTING TO MUI NE</h2>
+          <div class="getting-around-top">
+            <div class="getting-around-routes">
+              <article class="travel-route">
+                <p>Tan Son Nhat Airport → Ho Chi Minh City</p>
+                <p>Grab Car or Taxi (Vinasun / Mai Linh)</p>
+                <p>150K - 250K VND ($5-8)</p>
+                <button class="event-details-btn" type="button" data-event-detail="airport-to-city">View Detail <span
+                    aria-hidden="true">⌄</span></button>
+              </article>
+              <article class="travel-route">
+                <p>Ho Chi Minh City → Phan Thiet</p>
+                <p>180 - 200 km (3-4 hours journey)</p>
+                <button class="event-details-btn" type="button" data-event-detail="city-to-muine">View Detail <span
+                    aria-hidden="true">⌄</span></button>
+              </article>
+            </div>
+            <img class="getting-around-image" src="assets/images/grad.png" alt="Using a ride-hailing app in Vietnam">
+          </div>
+
+          <div class="coach-card">
+            <img src="assets/images/icons/bus.png" alt="">
+            <div>
+              <h3>COMPLIMENTARY WEDDING COACH</h3>
+              <p>We are providing a free round-trip coach between HCMC and Villa Aria Mui Ne.</p>
+              <p>Please RSVP if you'd like to join.</p>
+            </div>
+          </div>
+
+          <div class="travel-alternatives">
+            <div class="alternatives-copy">
+              <p>Getting Around Locally:</p>
+              <ul>
+                <li>Limousine Van / Private Car (350K - 500K VND)</li>
+                <li>Train (HCMC to Phan Thiet)</li>
+                <li>Grab App for local trips</li>
+              </ul>
+              <button class="event-details-btn" type="button" data-event-detail="muine-alternatives">View Detail <span
+                  aria-hidden="true">⌄</span></button>
+            </div>
+          </div>
+
+          <template data-invite-detail="airport-to-city" data-language="en"
+            data-title="Tan Son Nhat Airport → Ho Chi Minh City">
+            <p>Tan Son Nhat International Airport (SGN) is approximately 7–8 km from the city centre (District 1). The
+              easiest option
+              is to take a taxi to your hotel. We strongly recommend Vinasun and Mai Linh taxis over other less
+              reputable options. You
+              could also book a <a href="https://www.grab.com/" target="_blank" rel="noopener noreferrer">Grab</a> car
+              (around 150,000–250,000 VND / €5–8) through the Grab app, which typically takes 25–45 minutes
+              depending on traffic.</p>
+          </template>
+          <template data-invite-detail="city-to-muine" data-language="en" data-title="Ho Chi Minh City → Phan Thiet">
+            <p>
+              Phan Thiet is approximately 180–200 km from Ho Chi Minh City, with a journey of around 3–4 hours by car,
+              depending on traffic and your final destination.
+            </p>
+            <p>
+              Mui Ne is a coastal area located within Phan Thiet, known for its beaches, resorts and fishing village.
+              It's where our wedding venue, Villa Aria, is located. When searching for transportation or planning your
+              journey, you may see both Phan Thiet and Mui Ne used as destination names.
+            </p>
+            <p>
+              We will be providing a coach transfer from Ho Chi Minh City to Mui Ne and back free of charge for wedding
+              guests.If you'd like to join the coach transfer, please indicate this in the RSVP section.
+            </p>
+            <p>
+              If not, the most convenient options are travelling by limousine van or private car. Several transport
+              companies operate daily services between Ho Chi Minh City and Phan Thiet, with fares generally ranging
+              from 350,000–500,000 VND (€10–15) per person.
+            </p>
+            <p class="bold ctrl-u">Established Bus Operators from Ho Chi Minh City to Phan Thiet</p>
+            <p>Please note that seats on some local bus services may be relatively small, as they are generally designed
+              for Vietnamese passengers.
+            </p>
+            <p class="bold">1. <a target="_blank"
+                href="https://www.google.com/search?kgmid=%2Fg%2F1tgjhsqd&utm_source=chatgpt.com">Phuong Trang (FUTA Bus
+                Lines)</a></p>
+            <ul>
+              <li>
+                <p><span class="bold">Bus types</span>: 34-seat sleeper buses and limousine coaches.</p>
+              </li>
+              <li>
+                <p><span class="bold">Estimated ticket price</span>: VND 230,000–530,000 (approximately US$9–21 / £7–16)
+                  per person, depending on the bus type.</p>
+              </li>
+              <li>
+                <p><span class="bold">Pick-up points in Ho Chi Minh City</span>: Mien Dong New Bus Station, Mien Tay Bus
+                  Station, and Le Hong Phong office.</p>
+              </li>
+              <li>
+                <p><span class="bold">Highlights</span>: Frequent departures, reliable service, and a well-established
+                  operator.</p>
+              </li>
+              <li><a href="https://maps.app.goo.gl/WXARV88CZrGjpy8e7?utm_source=chatgpt.com" target="_blank"
+                  rel="noopener noreferrer">MAP</a></li>
+            </ul>
+            <p class="bold">2. <a target="_blank"
+                href="https://www.google.com/search?kgmid=%2Fg%2F11v5_v95gy&utm_source=chatgpt.com">Kumho Samco</a></p>
+            <ul>
+              <li>
+                <p><span class="bold">Bus types</span>: 32-seat sleeper buses and VIP limousine coaches.</p>
+              </li>
+              <li>
+                <p><span class="bold">Estimated ticket price</span>: Around VND 210,000 (approximately US$8 / £6) per
+                  person, one way.</p>
+              </li>
+              <li>
+                <p><span class="bold">Pick-up points in Ho Chi Minh City</span>: Pham Ngu Lao office (District 1) and
+                  Mien Dong New Bus Station.</p>
+              </li>
+              <li>
+                <p><span class="bold">Booking hotline</span>: 1900 6065</p>
+              </li>
+              <li><a href="https://maps.app.goo.gl/2DFgR1DvAa3DEbFA7?utm_source=chatgpt.com" target="_blank"
+                  rel="noopener noreferrer">MAP</a></li>
+            </ul>
+
+            <p class="bold">3. <a target="_blank" href="https://namhaitravel.com/?utm_source=chatgpt.com">Nam Hai
+                Travel</a></p>
+            <ul>
+              <li>
+                <p><span class="bold">Bus types</span>: 34-seat sleeper buses and limousine coaches.</p>
+              </li>
+              <li>
+                <p><span class="bold">Estimated ticket price</span>: VND 180,000–260,000 (approximately US$7–10 / £5–8)
+                  per person, one way.</p>
+              </li>
+              <li>
+                <p><span class="bold">Pick-up points in Ho Chi Minh City</span>: 355 Pham Ngu Lao Street, Ben Thanh Ward
+                  (District 1).</p>
+              </li>
+              <li>
+                <p><span class="bold">Booking hotline</span>: 0936 363 652</p>
+              </li>
+              <li><a href="https://maps.app.goo.gl/rDiqbz1W5oNcswme7?utm_source=chatgpt.com" target="_blank"
+                  rel="noopener noreferrer">MAP</a></li>
+            </ul>
+            <p>
+              You can also take a train from Saigon Railway Station to Phan Thiet, with a journey of approximately 3.5–4
+              hours. From Phan Thiet Railway Station, you'll need to arrange a taxi or hotel transfer to your
+              accommodation.
+            </p>
+          </template>
+          <template data-invite-detail="muine-alternatives" data-language="en" data-title="Getting Around Locally">
+            <p>In Ho Chi Minh City, <a href="https://www.grab.com/" target="_blank" rel="noopener noreferrer">Grab</a>
+              is the easiest way to get around. The app offers both car and motorcycle options, making it convenient for
+              short trips or exploring the city.</p>
+            <p>Grab is also available in Phan Thiet and Mui Ne, although ride availability may be more limited than in
+              Ho Chi Minh City. You can also ask your hotel to arrange a local taxi. For longer journeys, you might want
+              to arrange transportation through your hotel in advance.
+            </p>
+            <p>Download Grab:</p>
+            <p><a href="https://apps.apple.com/app/grab-taxi-food-delivery/id647268330" target="_blank"
+                rel="noopener noreferrer">↓ App Store</a></p>
+            <p><a href="https://play.google.com/store/apps/details?id=com.grabtaxi.passenger" target="_blank"
+                rel="noopener noreferrer">↓ Google Play</a></p>
+          </template>
+        </div>
+
+        <div class="information">
+          <h2>04. PRACTICAL INFORMATION</h2>
+          <div class="information-cards">
+            <article class="information-card">
+              <div class="box-text">
+                <h3>CURRENCY</h3>
+                <p>Vietnamese Dong (VND)</p>
+                <p>Roughly&nbsp;&nbsp; 1 USD = 25,800 VND</p>
+                <p>1 GBP = 33,700 VND</p>
+                <p>ATMs available in HCMC; carry cash for Mui Ne.</p>
+              </div>
+              <button class="event-details-btn" type="button" data-event-detail="practical-currency">View Detail <span
+                  aria-hidden="true">⌄</span></button>
+            </article>
+            <article class="information-card">
+              <div class="box-text">
+                <h3>MOBILE / INTERNET</h3>
+                <p>Get an eSIM before travelling or buy a local SIM at the airport.</p>
+                <p>Data is very inexpensive.</p>
+              </div>
+              <button class="event-details-btn" type="button" data-event-detail="practical-internet">View Detail <span
+                  aria-hidden="true">⌄</span></button>
+            </article>
+          </div>
+          <template data-invite-detail="practical-currency" data-language="en" data-title="Currency">
+            <p>TThe local currency is the Vietnamese Dong (VND). As a rough guide, <span class="bold">25,800 VND is
+                approximately US$1, while 33,700 VND is approximately £1</span>. ATMs are widely available throughout Ho
+              Chi Minh City, while there are fewer options in Phan Thiet and Mui Ne, so it's worth carrying some cash
+              with you. Credit and debit cards are generally accepted at hotels and larger restaurants, but smaller
+              local businesses may prefer
+              cash.
+            </p>
+          </template>
+          <template data-invite-detail="practical-internet" data-language="en" data-title="Mobile / Internet">
+            <p>Grab an eSIM before you go ( <a href="https://www.bytesim.com/" target="_blank"
+                rel="noopener noreferrer">ByteSIM</a> is our wedding planner’s recommendation) or buy a local SIM at the
+              airport. Data is very inexpensive in Vietnam. Most hotels and cafes have free Wi-Fi.
+            </p>
+          </template>
+        </div>
+
+        <div class="thing-todo">
+          <h2>05. THINGS TO DO IN<br>PHAN THIET &amp; MUI NE</h2>
+          <div class="thing-todo-tabs" role="tablist" aria-label="Things to do">
+            <button class="thing-todo-tab is-active" id="thing-tab-places" type="button" role="tab" aria-selected="true"
+              aria-controls="thing-panel-places" data-thing-slide="0">PLACES TO VISIT</button>
+            <button class="thing-todo-tab" id="thing-tab-food" type="button" role="tab" aria-selected="false"
+              aria-controls="thing-panel-food" data-thing-slide="1">LOCAL FOOD</button>
+          </div>
+          <div class="swiper thing-todo-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide" id="thing-panel-places" role="tabpanel" aria-labelledby="thing-tab-places">
+                <div class="thing-todo-grid">
+                  <article class="thing-card">
+                    <img src="assets/images/thing_to_do/image1.png" alt="White Sand Dunes in Mui Ne" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>WHITE SAND DUNES</h3>
+                      <p class="thing-card-meta">Time: 1–2 hours<br>Entry fee: approx. 15,000 VND<br>Jeep/ATV: extra</p>
+                      <p>One of Mui Ne's most iconic landscapes, featuring endless white sand dunes and a beautiful
+                        lake. A popular spot for jeep rides, photography and sandboarding.</p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/thing_to_do/image4.png" alt="Red Sand Dunes in Mui Ne" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>RED SAND DUNES</h3>
+                      <p class="thing-card-meta">Time: 30–60 minutes<br>Entry fee: FREE<br>Sandboard rental:
+                        20,000–50,000 VND</p>
+                      <p>Famous for their warm reddish-orange sand, these dunes are especially beautiful at sunset. Try
+                        sand-sledding down the slopes on a plastic board or simply enjoy the panoramic coastal views. A
+                        great spot for memorable holiday photos.</p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/thing_to_do/image6.png" alt="Po Sah Inu Cham Towers" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>PO SAH INU CHAM TOWERS</h3>
+                      <p class="thing-card-meta">Time: 1–2 hours<br>Entry fee: approx. 15,000 VND</p>
+                      <p>Step back in time at this ancient Cham temple complex, dating back to the 8th–9th century.
+                        Explore the beautifully preserved brick towers, learn about the region's Cham heritage and enjoy
+                        lovely views overlooking Phan Thiet.</p>
+                    </div>
+                  </article>
+
+                  <article class="thing-card">
+                    <img src="assets/images/thing_to_do/image3.png" alt="Po Sah Inu Cham Towers" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>MUI NE FISHING VILLAGE</h3>
+                      <p class="thing-card-meta">Time: 30–60 minutes<br>Entry fee: free <br> Best time: 5:00–7:00 AM</p>
+                      <p>Experience authentic coastal life at this lively fishing harbour. Arrive early to see colourful
+                        fishing boats,
+                        traditional basket boats and fishermen bringing in their fresh catch of the day. You can also
+                        explore the local seafood
+                        market and enjoy the lively morning atmosphere.</p>
+                    </div>
+                  </article>
+
+                  <article class="thing-card">
+                    <img src="assets/images/thing_to_do/image2.png" alt="Po Sah Inu Cham Towers" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>MUI NE MINERAL MUD BATH</h3>
+                      <p class="thing-card-meta">Time: 1.5–2 hours<br>Packages from approx. 1,000,000 VND per tub <br>
+                        Location: 133A Nguyen Dinh Chieu, Mui Ne</p>
+                      <p>Treat yourself to a relaxing wellness experience at Mui Ne's mineral mud bath centre. Enjoy a
+                        warm mineral mud soak,
+                        followed by mineral water pools, jacuzzi and sauna facilities. Some packages also include
+                        massage treatments and
+                        refreshments. Perfect for unwinding after a day of exploring.</p>
+                    </div>
+                  </article>
+
+                  <article class="thing-card">
+                    <img src="assets/images/thing_to_do/image5.png" alt="Po Sah Inu Cham Towers" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>SAFARI CAFE – NOVAWORLD PHAN THIET</h3>
+                      <p class="thing-card-meta">Time: 1.5–2 hours<br>Tickets: approx. 135,000 VND (€4.80) <br>Opening
+                        hours: 09:00–17:00 <br> Location: NovaWorld Phan Thiet, Tien Thanh</p>
+                      <p>Step into a little piece of the wilderness at this 15-hectare semi-wildlife park. Meet
+                        giraffes, zebras, ostriches and
+                        other animals roaming across open grasslands. Enjoy a unique tractor-trailer safari ride, get up
+                        close with the animals
+                        and even try feeding some of them. A fun experience for both adults and children!</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="swiper-slide" id="thing-panel-food" role="tabpanel" aria-labelledby="thing-tab-food">
+                <div class="thing-todo-grid">
+                  <article class="thing-card">
+                    <img src="assets/images/foods/1.jpg" alt="Fresh seafood at Mui Ne fishing village" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>BÁNH CĂN (MINI RICE PANCAKES)</h3>
+                      <p>Small, crispy rice pancakes cooked in clay moulds, often topped with quail eggs or seafood.
+                        Served with a flavourful
+                        dipping sauce, green onions and fresh herbs. A local breakfast favourite.</p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/foods/2.jpeg" alt="Fishing boats along the coast near Mui Ne"
+                      loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>BÁNH QUAI VẠC (SHRIMP DUMPLINGS)</h3>
+                      <p>Delicate, translucent dumplings filled with shrimp, topped with crispy fried shallots and
+                        served with sweet and savoury
+                        fish sauce. A signature street food of Phan Thiet.
+                      </p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/foods/3.jpeg" alt="A local cafe in Mui Ne" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>LẨU THẢ (PHAN THIET SEAFOOD HOTPOT)</h3>
+                      <p>A colourful local speciality featuring fresh fish, shrimp, pork, fresh vegetables and herbs,
+                        served with rice vermicelli
+                        and a rich dipping sauce. A must-try for seafood lovers.</p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/foods/4.jpeg" alt="A local cafe in Mui Ne" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>FRESH LOCAL SEAFOOD</h3>
+                      <p>Enjoy freshly caught seafood, from grilled scallops with spring onions and peanuts to steamed
+                        prawns, grilled squid,
+                        crab and local fish. Best enjoyed at a seaside seafood restaurant.</p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/foods/5.jpeg" alt="A local cafe in Mui Ne" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>BÁNH RẾ (CRISPY SWEET POTATO CAKE)</h3>
+                      <p>A traditional Phan Thiet sweet treat made from thin strands of sweet potato or cassava,
+                        deep-fried until crispy and
+                        coated with a light layer of caramelised sugar. Great as a snack or souvenir.</p>
+                    </div>
+                  </article>
+                  <article class="thing-card">
+                    <img src="assets/images/foods/6.jpeg" alt="A local cafe in Mui Ne" loading="lazy">
+                    <div class="thing-card-copy">
+                      <h3>FRESH COCONUT WATER</h3>
+                      <p>Cool down with freshly opened coconut water, a refreshing tropical drink to enjoy under the
+                        sunshine or by the beach.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="rsvp" id="rsvp">
       <div class="content">
         <div class="title" data-animate="fade-in" data-i18n="rsvp.title">Attendance confirmation
@@ -963,6 +1432,67 @@
           </div>
         </form>
 
+      </div>
+    </section>
+
+    <section class="faqs" id="faqs">
+      <div class="content">
+        <div class="faq-box" data-animate="fade-in">
+          <h2 data-i18n="faqs.title">FAQs</h2>
+          <div class="faq-container">
+            <div class="faq-item active">
+              <button class="faq-header" type="button" aria-expanded="true">
+                <span data-i18n="faqs.gettingAround.question">How do I get around in Vietnam?</span>
+                <span class="icon">−</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.gettingAround.answer"></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" type="button" aria-expanded="false">
+                <span data-i18n="faqs.mobileInternet.question">Mobile &amp; Internet</span>
+                <span class="icon">+</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.mobileInternet.answer"></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" type="button" aria-expanded="false">
+                <span data-i18n="faqs.water.question">Is tap water safe to drink?</span>
+                <span class="icon">+</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.water.answer"></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" type="button" aria-expanded="false">
+                <span data-i18n="faqs.currency.question">What currency is used in Vietnam? Can I pay by card?</span>
+                <span class="icon">+</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.currency.answer"></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" type="button" aria-expanded="false">
+                <span data-i18n="faqs.coach.question">Can I travel to Phan Thiet with the couple?</span>
+                <span class="icon">+</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.coach.answer"></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" type="button" aria-expanded="false">
+                <span data-i18n="faqs.extendStay.question">Can I extend my stay in Villa Aria?</span>
+                <span class="icon">+</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.extendStay.answer"></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-header" type="button" aria-expanded="false">
+                <span data-i18n="faqs.packing.question">What to Pack</span>
+                <span class="icon">+</span>
+              </button>
+              <div class="faq-content" data-i18n="faqs.packing.answer">
+
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
     <div class="music-box">

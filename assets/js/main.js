@@ -96,6 +96,32 @@
         pauseOnMouseEnter: true, // dừng khi rê chuột vào, bỏ dòng này nếu không muốn
       },
     });
+
+    const thingTodoElement = document.querySelector(".thing-todo-swiper");
+    if (thingTodoElement) {
+      const thingTabs = Array.from(document.querySelectorAll(".thing-todo-tab"));
+      const thingTodoSwiper = new Swiper(thingTodoElement, {
+        slidesPerView: 1,
+        speed: 550,
+        autoHeight: true,
+        allowTouchMove: true,
+        on: {
+          slideChange() {
+            thingTabs.forEach((tab, index) => {
+              const selected = index === this.activeIndex;
+              tab.classList.toggle("is-active", selected);
+              tab.setAttribute("aria-selected", String(selected));
+            });
+          },
+        },
+      });
+
+      thingTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          thingTodoSwiper.slideTo(Number(tab.dataset.thingSlide));
+        });
+      });
+    }
   }
 
   /* ======================================================
@@ -487,9 +513,11 @@
     function openItem(el) {
       const content = qs(".faq-content", el);
       const icon = qs(".icon", el);
+      const header = qs(".faq-header", el);
       if (!content || !icon) return;
 
       el.classList.add("active");
+      if (header) header.setAttribute("aria-expanded", "true");
 
       gsap.to(content, { height: "auto", duration: 0.4, ease: "power2.out" });
       gsap.to(icon, {
@@ -502,9 +530,11 @@
     function closeItem(el) {
       const content = qs(".faq-content", el);
       const icon = qs(".icon", el);
+      const header = qs(".faq-header", el);
       if (!content || !icon) return;
 
       el.classList.remove("active");
+      if (header) header.setAttribute("aria-expanded", "false");
 
       gsap.to(content, { height: 0, duration: 0.3, ease: "power2.inOut" });
       gsap.to(icon, {
@@ -519,14 +549,18 @@
       const content = qs(".faq-content", item);
       if (!header) return;
 
+      header.setAttribute("aria-expanded", String(item.classList.contains("active")));
+
       if (item.classList.contains("active")) {
         gsap.set(content, { height: "auto" });
       }
 
       header.addEventListener("click", () => {
         const isOpen = item.classList.contains("active");
+        const group = item.closest(".faq-container");
+        const groupItems = group ? qsa(".faq-item", group) : [item];
 
-        items.forEach((el) => {
+        groupItems.forEach((el) => {
           if (el !== item) closeItem(el);
         });
 
@@ -718,15 +752,21 @@
         if (!window.Swal) return;
         const lang = document.documentElement.lang === "vi" ? "vi" : "en";
         const detailKey = button.dataset.eventDetail;
-        const template = document.querySelector(
+        let template = document.querySelector(
           `template[data-invite-detail="${detailKey}"][data-language="${lang}"]`
         );
+        if (!template && lang !== "en") {
+          template = document.querySelector(
+            `template[data-invite-detail="${detailKey}"][data-language="en"]`
+          );
+        }
         if (!template) return;
+        const templateLanguage = template.dataset.language;
 
         Swal.fire({
           title: template.dataset.title,
           html: template.innerHTML,
-          confirmButtonText: lang === "vi" ? "Đóng" : "Close",
+          confirmButtonText: templateLanguage === "vi" ? "Đóng" : "Close",
           buttonsStyling: false,
           customClass: {
             popup: "invite-detail-popup",
