@@ -7,9 +7,9 @@
     .content {
         background:
             url('../../assets/images/flower_02.png') no-repeat top left / 25%,
-            url('../../assets/images/base_bg.png') repeat center / cover;
+            url('../../assets/images/base_bg.png') repeat center / 105%;
         margin: 0 auto;
-        padding: 10% 0;
+        padding: 10% 0 5%;
         width: 100%;
     }
 
@@ -276,6 +276,78 @@
         }
     }
 
+    // dinner menu
+    .dinner-menu {
+        background:
+            url('../../assets/images/menu_bg.png') no-repeat 50% 50% / 100%;
+        // border: 2px solid rgba(255, 255, 255, .9);
+        // border-radius: 50% 50% 0 0;
+        max-width: 100%;
+        padding: 17% 0 0%;
+        margin-top: 8%;
+        text-align: center;
+        width: 100%;
+        aspect-ratio: 500 / 600;
+    }
+
+    .dinner-menu-title {
+        color: $title-color;
+        font-family: $font-PinyonScript;
+        font-size: 84px;
+        font-weight: 400;
+        line-height: 1.15;
+        margin: 0% 0 4%;
+    }
+
+    .dinner-menu-content {
+        font-family: $font-MontserratLight;
+        line-height: 1.65;
+        position: relative;
+
+        .img-label {
+            max-width: 178px;
+            position: absolute;
+            bottom: -12%;
+            left: 7%;
+        }
+
+        .menu-course {
+            margin: 0 0 3%;
+
+            h3 {
+                color: $title-color;
+                font-family: $font-NotoSerifKRExtraLight;
+                font-size: 22px;
+                font-weight: 400;
+            }
+
+            p {
+                color: rgba($text-color, .48);
+                margin: 0;
+                font-size: 20px;
+                font-size: $font-MontserratRegular;
+            }
+
+            .menu-choice,
+            .menu-choice-inline {
+                color: $text-color;
+                font-family: $font-lora;
+                font-style: italic;
+            }
+        }
+
+        .menu-course--dessert {
+            margin-bottom: 0;
+        }
+    }
+
+    .text-bottom {
+        font-size: 18px;
+        font-family: $font-MontserratRegular;
+        line-height: 1.6;
+        padding: 0 5%;
+    }
+
     @media (max-width: 1282px) {
         .wedding-day-header {
             h2 {
@@ -368,6 +440,31 @@
                 font-size: calc((21 / 1282) * 100vw);
                 max-width: calc((730 / 1282) * 100vw);
             }
+        }
+
+        // dinner menu
+        .dinner-menu-title {
+            font-size: calc((84 / 1282) * 100vw);
+        }
+
+        .dinner-menu-content {
+            .img-label {
+                max-width: calc((178 / 1282) * 100vw);
+            }
+
+            .menu-course {
+                h3 {
+                    font-size: calc((22 / 1282) * 100vw);
+                }
+
+                p {
+                    font-size: calc((20 / 1282) * 100vw);
+                }
+            }
+        }
+
+        .text-bottom {
+            font-size: calc((18 / 1282) * 100vw);
         }
     }
 
@@ -496,6 +593,34 @@
             .timeline-description {
                 font-size: calc((14 / 600) * 100vw);
             }
+        }
+
+        // dinner menu
+        .dinner-menu-title {
+            font-size: calc((44 / 600) * 100vw);
+        }
+
+        .dinner-menu-content {
+            line-height: 1.4;
+
+            .img-label {
+                max-width: calc((78 / 600) * 100vw);
+            }
+
+            .menu-course {
+                h3 {
+                    font-size: calc((12 / 600) * 100vw);
+                }
+
+                p {
+                    font-size: calc((11 / 600) * 100vw);
+                }
+            }
+        }
+
+        .text-bottom {
+            font-size: calc((12 / 600) * 100vw);
+            padding: 0 10%;
         }
     }
 }

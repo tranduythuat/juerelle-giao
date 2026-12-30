@@ -1417,9 +1417,9 @@ nav .sidebar a {
   width: 100%;
 }
 .wedding-day .content {
-  background: url("../../assets/images/flower_02.png") no-repeat top left/25%, url("../../assets/images/base_bg.png") repeat center/cover;
+  background: url("../../assets/images/flower_02.png") no-repeat top left/25%, url("../../assets/images/base_bg.png") repeat center/105%;
   margin: 0 auto;
-  padding: 10% 0;
+  padding: 10% 0 5%;
   width: 100%;
 }
 .wedding-day .wedding-day-header {
@@ -1647,6 +1647,64 @@ nav .sidebar a {
   margin: 0;
   max-width: 730px;
 }
+.wedding-day .dinner-menu {
+  background: url("../../assets/images/menu_bg.png") no-repeat 50% 50%/100%;
+  max-width: 100%;
+  padding: 17% 0 0%;
+  margin-top: 8%;
+  text-align: center;
+  width: 100%;
+  aspect-ratio: 500/600;
+}
+.wedding-day .dinner-menu-title {
+  color: #40558c;
+  font-family: "PinyonScript", sans-serif;
+  font-size: 84px;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0% 0 4%;
+}
+.wedding-day .dinner-menu-content {
+  font-family: "MontserratLight", sans-serif;
+  line-height: 1.65;
+  position: relative;
+}
+.wedding-day .dinner-menu-content .img-label {
+  max-width: 178px;
+  position: absolute;
+  bottom: -12%;
+  left: 7%;
+}
+.wedding-day .dinner-menu-content .menu-course {
+  margin: 0 0 3%;
+}
+.wedding-day .dinner-menu-content .menu-course h3 {
+  color: #40558c;
+  font-family: "NotoSerifKRExtraLight", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+}
+.wedding-day .dinner-menu-content .menu-course p {
+  color: rgba(50, 67, 114, 0.48);
+  margin: 0;
+  font-size: 20px;
+  font-size: "MontserratRegular", sans-serif;
+}
+.wedding-day .dinner-menu-content .menu-course .menu-choice,
+.wedding-day .dinner-menu-content .menu-course .menu-choice-inline {
+  color: #324372;
+  font-family: "Lora", sans-serif;
+  font-style: italic;
+}
+.wedding-day .dinner-menu-content .menu-course--dessert {
+  margin-bottom: 0;
+}
+.wedding-day .text-bottom {
+  font-size: 18px;
+  font-family: "MontserratRegular", sans-serif;
+  line-height: 1.6;
+  padding: 0 5%;
+}
 @media (max-width: 1282px) {
   .wedding-day .wedding-day-header h2 {
     font-size: 7.8783151326vw;
@@ -1714,6 +1772,21 @@ nav .sidebar a {
   .wedding-day .timeline-copy .timeline-description {
     font-size: 1.6380655226vw;
     max-width: 56.9422776911vw;
+  }
+  .wedding-day .dinner-menu-title {
+    font-size: 6.5522620905vw;
+  }
+  .wedding-day .dinner-menu-content .img-label {
+    max-width: 13.8845553822vw;
+  }
+  .wedding-day .dinner-menu-content .menu-course h3 {
+    font-size: 1.7160686427vw;
+  }
+  .wedding-day .dinner-menu-content .menu-course p {
+    font-size: 1.5600624025vw;
+  }
+  .wedding-day .text-bottom {
+    font-size: 1.4040561622vw;
   }
 }
 @media (max-width: 600px) {
@@ -1811,6 +1884,25 @@ nav .sidebar a {
   }
   .wedding-day .timeline-copy .timeline-description {
     font-size: 2.3333333333vw;
+  }
+  .wedding-day .dinner-menu-title {
+    font-size: 7.3333333333vw;
+  }
+  .wedding-day .dinner-menu-content {
+    line-height: 1.4;
+  }
+  .wedding-day .dinner-menu-content .img-label {
+    max-width: 13vw;
+  }
+  .wedding-day .dinner-menu-content .menu-course h3 {
+    font-size: 2vw;
+  }
+  .wedding-day .dinner-menu-content .menu-course p {
+    font-size: 1.8333333333vw;
+  }
+  .wedding-day .text-bottom {
+    font-size: 2vw;
+    padding: 0 10%;
   }
 }
 

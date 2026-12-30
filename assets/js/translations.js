@@ -56,6 +56,32 @@ window.translations = {
     "weddingDay.timeline.party.title": "Party",
     "weddingDay.timeline.party.description": "Let's enjoy the music, hit the dance floor and celebrate the night away!",
 
+    "dinnerMenu.title": "Dinner Menu",
+    "dinnerMenu.choice": "A choice of:",
+    "dinnerMenu.starter.title": "STARTER",
+    "dinnerMenu.starter.mussels": "Grilled mussels with lemongrass and galangal",
+    "dinnerMenu.starter.squid": "Chargrilled squid with mint sauce",
+    "dinnerMenu.starter.pork": "Grilled pork with papaya salad",
+    "dinnerMenu.soup.title": "SOUP",
+    "dinnerMenu.soup.pumpkin": "Pumpkin soup with cashew cream",
+    "dinnerMenu.firstMain.title": "FIRST MAIN",
+    "dinnerMenu.firstMain.dish": "Mui Ne seafood platter",
+    "dinnerMenu.salad.title": "SALAD",
+    "dinnerMenu.salad.dish": "Green mango salad with grilled shrimps",
+    "dinnerMenu.secondMain.title": "SECOND MAIN",
+    "dinnerMenu.secondMain.chicken": "Grilled chicken in Thai sauce, bamboo charcoal noodles and radish salad",
+    "dinnerMenu.secondMain.cobia": "Yaki miso cobia with zucchini and roasted potatoes",
+    "dinnerMenu.secondMain.prawn": "Braised tiger prawn in chili sauce with rice and French beans",
+    "dinnerMenu.dessert.title": "DESSERT",
+    "dinnerMenu.dessert.cake": "Wedding cake",
+    "dinnerMenu.dessert.iceCream": "Homemade Ice cream.",
+    "dinnerMenu.dessert.chocolate": "Chocolate",
+    "dinnerMenu.dessert.mango": "Mango",
+    "dinnerMenu.dessert.strawberry": "Strawberry mascarpone",
+    "weddingDay.textBottom": `We've worked with Villa Aria to put together a menu for the evening that we hope you'll enjoy. <br>
+          Please make your selections for the Starter and Second Main in the RSVP section so the resort can prepare
+          accordingly.`,
+
     "ourstory.copy": `
       <p>Perhaps the best way to describe our love is through the things we both adore: the warmth of the sun, the
         respite of the shade and the shimmer of the sea.</p>
@@ -270,6 +296,32 @@ window.translations = {
     "weddingDay.timeline.party.time": "08:30 PM",
     "weddingDay.timeline.party.title": "Party",
     "weddingDay.timeline.party.description": "Hòa mình vào âm nhạc, bước lên sàn nhảy và tận hưởng một đêm tiệc thật đáng nhớ!",
+
+    "dinnerMenu.title": "Menu tiệc tối",
+    "dinnerMenu.choice": "Vui lòng lựa chọn 1 trong 3 món:",
+    "dinnerMenu.starter.title": "KHAI VỊ",
+    "dinnerMenu.starter.mussels": "Vẹm xanh nướng riềng sả",
+    "dinnerMenu.starter.squid": "Mực ống nướng sốt ớt và salad bạc hà",
+    "dinnerMenu.starter.pork": "Thịt heo nướng dùng kèm gỏi đu đủ",
+    "dinnerMenu.soup.title": "SÚP",
+    "dinnerMenu.soup.pumpkin": "Súp bí đỏ kem hạt điều",
+    "dinnerMenu.firstMain.title": "MÓN CHÍNH ĐẦU TIÊN",
+    "dinnerMenu.firstMain.dish": "Hải sản nướng",
+    "dinnerMenu.salad.title": "SALAD",
+    "dinnerMenu.salad.dish": "Gỏi xoài xanh tôm nướng",
+    "dinnerMenu.secondMain.title": "MÓN CHÍNH THỨ HAI",
+    "dinnerMenu.secondMain.chicken": "Gà nướng xốt Thái dùng kèm mỳ than tre và salad củ cải đỏ",
+    "dinnerMenu.secondMain.cobia": "Cá bóp nướng sốt miso với bí ngòi và khoai tây áp chảo",
+    "dinnerMenu.secondMain.prawn": "Tôm sú sốt ớt dùng kèm cơm và đậu que xào tỏi",
+    "dinnerMenu.dessert.title": "TRÁNG MIỆNG",
+    "dinnerMenu.dessert.cake": "Bánh cưới",
+    "dinnerMenu.dessert.iceCream": "Kem nhà làm.",
+    "dinnerMenu.dessert.chocolate": "Chocolate",
+    "dinnerMenu.dessert.mango": "Xoài",
+    "dinnerMenu.dessert.strawberry": "Dâu tây mascarpone",
+    "weddingDay.textBottom": `Chúng tôi đã cùng Villa Aria chuẩn bị thực đơn riêng cho buổi tối và hy vọng bạn sẽ yêu thích những món ăn được lựa chọn. <br>
+          Để resort có thể chuẩn bị chu đáo, bạn vui lòng chọn món khai vị (Starter) và món chính thứ hai (Second Main) trong mục RSVP nhé!`,
+
     "ourstory.copy": `
       <p>Có lẽ cách đẹp nhất để diễn tả tình yêu của chúng tôi chính là thông qua những điều mà cả hai cùng yêu thích: hơi ấm dịu dàng của ánh mặt trời, cảm giác bình yên khi tìm thấy bóng râm và ánh biển lấp lánh dưới nắng.</p>
       <p>Một tình yêu vừa mang đến cảm giác ấm áp, thân thuộc, vừa tươi mới và đầy sức sống.</p>
