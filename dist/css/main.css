@@ -1197,12 +1197,12 @@ nav .sidebar a {
   object-fit: cover;
   width: 100%;
 }
-@media (max-width: 700px) {
+@media (max-width: 600px) {
   .ourstory .content {
     padding: 42px 6% 56px;
   }
   .ourstory .story-copy {
-    font-size: clamp(13px, 3vw, 17px);
+    font-size: clamp(12px, 3vw, 17px);
     margin-bottom: 36px;
   }
   .ourstory .story-feature {
@@ -1688,7 +1688,7 @@ nav .sidebar a {
   font-weight: 400;
 }
 .wedding-day .dinner-menu-content .menu-course p {
-  color: rgba(50, 67, 114, 0.48);
+  color: rgba(50, 67, 114, 0.58);
   margin: 0;
   font-size: 20px;
   font-size: "MontserratRegular", sans-serif;
@@ -1898,7 +1898,7 @@ nav .sidebar a {
     max-width: 13vw;
   }
   .wedding-day .dinner-menu-content .menu-course h3 {
-    font-size: 2vw;
+    font-size: 2.1666666667vw;
   }
   .wedding-day .dinner-menu-content .menu-course p {
     font-size: 1.8333333333vw;
@@ -2181,9 +2181,8 @@ nav .sidebar a {
   gap: 8px;
   justify-content: center;
   line-height: 1.25;
-  margin: 10px 0 0;
-  min-width: 165px;
-  padding: 5px 13px;
+  margin: 2% 0 0;
+  padding: 1% 3%;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 .international .getting-around-vn .event-details-btn:hover, .international .getting-around-vn .event-details-btn:focus-visible,
@@ -2195,8 +2194,9 @@ nav .sidebar a {
 }
 .international .getting-around-vn .event-details-btn span:last-child,
 .international .information .event-details-btn span:last-child {
-  font-size: 13px;
   margin-left: 3px;
+  transform: translateY(-20%);
+  font-size: 22px;
 }
 .international .getting-around-image {
   display: block;
@@ -2471,6 +2471,10 @@ nav .sidebar a {
   .international .information .event-details-btn {
     font-size: 1.1700468019vw;
   }
+  .international .getting-around-vn .event-details-btn span:last-child,
+  .international .information .event-details-btn span:last-child {
+    font-size: 1.7160686427vw;
+  }
   .international .information > h2 {
     font-size: 2.496099844vw;
   }
@@ -2561,6 +2565,10 @@ nav .sidebar a {
   .international .getting-around-vn > h2 {
     font-size: 3.6666666667vw;
     margin-bottom: 8%;
+  }
+  .international .getting-around-vn .event-details-btn span:last-child,
+  .international .information .event-details-btn span:last-child {
+    font-size: 3vw;
   }
   .international .getting-around-top {
     gap: 8%;
